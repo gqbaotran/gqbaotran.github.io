@@ -111,6 +111,11 @@ button{font:inherit}
         
           
           
+            <button type="button" aria-pressed="false" style="min-height: 44px; padding: 0 18px; border-radius: 999px; cursor: pointer; font-size: calc(15.5px * var(--text-size)); border: 1px solid var(--bd); background: var(--surface); color: var(--ink)">Under review</button>
+          
+        
+          
+          
             <button type="button" aria-pressed="false" style="min-height: 44px; padding: 0 18px; border-radius: 999px; cursor: pointer; font-size: calc(15.5px * var(--text-size)); border: 1px solid var(--bd); background: var(--surface); color: var(--ink)">New</button>
           
         
@@ -129,9 +134,7 @@ button{font:inherit}
                 <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
                   <div style="line-height: 1.35">
                     <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Resonance May Destabilize Slow-Fast Linear Dynamics</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Conference</span>
-                    
-                      <span style="margin-left: 4px; font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--surface); background: var(--ink); border-radius: 4px; padding: 0 6px; white-space: nowrap">New</span>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Under review</span>
                     
                   </div>
                   <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b>, Daniel Liberzon, Hyungbo Shim</div>
@@ -554,9 +557,7 @@ button{font:inherit}
                 <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
                   <div style="line-height: 1.35">
                     <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Mixed Generalized-H₂/H∞ Unified Observer Design for a Class of Uncertain Nonlinear Parameter-Varying Systems</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Journal</span>
-                    
-                      <span style="margin-left: 4px; font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--surface); background: var(--ink); border-radius: 4px; padding: 0 6px; white-space: nowrap">New</span>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Under review</span>
                     
                   </div>
                   <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)">Dang-Hung Ngo, The-Phong Tran, Thanh-Phong Pham, <b>G. Q. Bao Tran</b>, Shin-Yu Wu, Chih-Chiang Chen</div>
@@ -739,9 +740,7 @@ button{font:inherit}
                 <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
                   <div style="line-height: 1.35">
                     <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Robust State-Parameter Estimation in Second-Order Thévenin Batteries</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Conference</span>
-                    
-                      <span style="margin-left: 4px; font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--surface); background: var(--ink); border-radius: 4px; padding: 0 6px; white-space: nowrap">New</span>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Under review</span>
                     
                   </div>
                   <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)">Wissam Khennoune, <b>G. Q. Bao Tran</b>, Thach Ngoc Dinh, Jérémy Van Gorp, Mathieu Moze</div>
@@ -991,7 +990,7 @@ class DCLogic { constructor(p) { this.props = p || {}; this.state = {}; }
 const H = "https://hal.science/", IE = "https://ieeexplore.ieee.org/document/", SD = "https://www.sciencedirect.com/science/article/pii/", AX = "https://arxiv.org/abs/";
 const DATA = [
   ["Stability of Slow-Fast Nonlinear Dynamics", "We study the stability of nonlinear systems subject to both slow and fast time variations (hence two-time-scale). Both variations may exhibit discontinuities, encompassing switched systems as a special case. We are particularly interested in the case where the system's equilibrium moves with the variations, for which asymptotic convergence is not possible. Our main tools include averaging techniques and perturbation analysis.", [
-    ["c",1,"G. Q. Bao Tran, Daniel Liberzon, Hyungbo Shim","Resonance May Destabilize Slow-Fast Linear Dynamics","under review, American Control Conference (ACC), Philadelphia, PA, USA","Jul. 2027",[]],
+    ["c",0,"G. Q. Bao Tran, Daniel Liberzon, Hyungbo Shim","Resonance May Destabilize Slow-Fast Linear Dynamics","under review, American Control Conference (ACC), Philadelphia, PA, USA","Jul. 2027",[]],
     ["c",1,"G. Q. Bao Tran, Daniel Liberzon, Hyungbo Shim","Stability of Slow-Fast Nonlinear Dynamics: Moving Equilibrium Case","65th IEEE Conference on Decision and Control (CDC), Honolulu, HI, USA","Dec. 2026",[["arXiv","http://arxiv.org/abs/2609.23851"]],"In Eq. (6), the norm should be ‖·‖ rather than |·|, since it is applied to a matrix."],
     ["c",1,"G. Q. Bao Tran, Daniel Liberzon, Hyungbo Shim","Stability of Slow-Fast Nonlinear Dynamics: Non-Periodic Case","27th MTNS, Waterloo, ON, Canada","Aug. 2026",[["pdf",SD+"S240589632600131X"],["arXiv",AX+"2606.18504"]]]
   ]],
@@ -1019,7 +1018,7 @@ const DATA = [
     ["c",1,"G. Q. Bao Tran, Thach Ngoc Dinh, Zhenhua Wang","Interval Observer Design Using Observability Decomposition for Detectable Linear Systems","23rd IFAC World Congress, Busan, South Korea","Aug. 2026",[["arXiv","http://arxiv.org/abs/2604.24939"]]]
   ], true],
   ["Observers for Linear-Like Systems", "These works mostly stem from research projects conducted during my Master’s studies. They primarily focus on estimation methods for a class of Nonlinear Parameter-Varying (NLPV) systems, with illustrative applications to semi-active automotive suspension systems. I refer to these systems as linear-like, as despite their having some nonlinearities, the proposed techniques rely largely on linear system properties.", [
-    ["j",1,"Dang-Hung Ngo, The-Phong Tran, Thanh-Phong Pham, G. Q. Bao Tran, Shin-Yu Wu, Chih-Chiang Chen","Mixed Generalized-H₂/H∞ Unified Observer Design for a Class of Uncertain Nonlinear Parameter-Varying Systems","under review, International Journal of Robust and Nonlinear Control","",[]],
+    ["j",0,"Dang-Hung Ngo, The-Phong Tran, Thanh-Phong Pham, G. Q. Bao Tran, Shin-Yu Wu, Chih-Chiang Chen","Mixed Generalized-H₂/H∞ Unified Observer Design for a Class of Uncertain Nonlinear Parameter-Varying Systems","under review, International Journal of Robust and Nonlinear Control","",[]],
     ["j",0,"G. Q. Bao Tran, Thanh-Phong Pham, Olivier Sename","Unified Generalized H₂ Nonlinear Parameter Varying Observer: Application to Automotive Suspensions","IEEE Control Systems Letters (jointly presented at the 61st IEEE Conference on Decision and Control (CDC))","Jun. 2022",[["pdf",IE+"9807330"],["hal","https://hal.archives-ouvertes.fr/hal-03728526"]]],
     ["j",0,"G. Q. Bao Tran, Thanh-Phong Pham, Olivier Sename, Eduarda Costa, Péter Gáspár","Integrated Comfort-Adaptive Cruise and Semi-Active Suspension Control for an Autonomous Vehicle: An LPV Approach","Electronics","Mar. 2021",[["pdf","https://www.mdpi.com/2079-9292/10/7/813/html"],["code","https://github.com/TRAN-Gia-Quoc-Bao/Project-Comfort-Vehicle-Control"]]],
     ["c",0,"G. Q. Bao Tran, Thanh-Phong Pham, Olivier Sename","Fault Estimation Observers for the Vehicle Suspension with a Varying Chassis Mass","12th IFAC SAFEPROCESS, Ferrara, Italy","Jun. 2024",[["pdf",SD+"S240589632400291X"],["hal",H+"hal-04547667"]]],
@@ -1030,7 +1029,7 @@ const DATA = [
   ]],
   ["Estimation in Multi-Rotors", "These works result from collaborations with colleagues on state and uncertainty estimation—encompassing unknown parameters, disturbances, and faults—in multi-rotor systems and batteries. The multi-rotor works are supported by experimental validation using a drone test bench at The University of Tokyo.", [
     ["j",0,"G. Q. Bao Tran, Binh-Minh Nguyen","Hierarchical Estimation of Uncertainties in Multi-Rotors: A Yaw-Motion Study Using Test Bench","Control Engineering Practice (jointly presented at the 23rd IFAC World Congress)","Feb. 2026",[["pdf, open access",SD+"S0967066126001310"],["hal",H+"hal-05531961"]]],
-    ["c",1,"Wissam Khennoune, G. Q. Bao Tran, Thach Ngoc Dinh, Jérémy Van Gorp, Mathieu Moze","Robust State-Parameter Estimation in Second-Order Thévenin Batteries","under review, European Control Conference (ECC), Brussels, Belgium","Jul. 2027",[["arXiv",AX+"2611.13202"],["code","https://github.com/wissamkh18/RSPESOTB"]]],
+    ["c",0,"Wissam Khennoune, G. Q. Bao Tran, Thach Ngoc Dinh, Jérémy Van Gorp, Mathieu Moze","Robust State-Parameter Estimation in Second-Order Thévenin Batteries","under review, European Control Conference (ECC), Brussels, Belgium","Jul. 2027",[["arXiv",AX+"2611.13202"],["code","https://github.com/wissamkh18/RSPESOTB"]]],
     ["c",0,"G. Q. Bao Tran, Binh-Minh Nguyen","Towards Parameter and Unknown Input Estimation for Multi-Rotors","SICE International Symposium on Control Systems (ISCS), Osaka, Japan","Mar. 2025",[]]
   ]],
   ["Teleoperation", "We address stability and transmission conditions in teleoperation systems with delays.", [
@@ -1049,7 +1048,7 @@ const KIND = { b: "Book / Thesis", j: "Journal", c: "Conference" };
 const cap = (t) => t.charAt(0).toUpperCase() + t.slice(1);
 const LABEL = { "pdf": "PDF", "hal": "HAL", "code": "Code", "pdf, open access": "PDF, open access", "hal, full": "HAL, full" };
 const ME = "G. Q. Bao Tran";
-const FILTERS = [["all","All"],["j","Journals"],["c","Conferences"],["b","Books & thesis"],["new","New"]];
+const FILTERS = [["all","All"],["j","Journals"],["c","Conferences"],["b","Books & thesis"],["r","Under review"],["new","New"]];
 const THEME_KEY = "gqbt-theme";
 const readTheme = () => { try { const v = localStorage.getItem(THEME_KEY); if (v === "dark" || v === "light") return v; } catch (e) {} try { if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) return "dark"; } catch (e) {} return "light"; };
 const readStored = () => { try { return localStorage.getItem(THEME_KEY); } catch (e) { return null; } };
@@ -1107,7 +1106,7 @@ class Component extends DCLogic {
         n += 1;
         const k = p[2].indexOf(ME);
         return {
-          n, kind: KIND[p[0]], isNew: !!p[1], type: p[0],
+          n, kind: /^under review/i.test(p[4]) ? "Under review" : KIND[p[0]], isNew: !!p[1] && !/^under review/i.test(p[4]), type: /^under review/i.test(p[4]) ? "r" : p[0],
           a1: k < 0 ? p[2] : p[2].slice(0, k), me: k < 0 ? "" : ME, a2: k < 0 ? "" : p[2].slice(k + ME.length),
           title: p[3], venue: cap(p[4]), date: p[5], dateSuffix: p[5] ? ", " + p[5] : "",
           links: p[6].map((l) => ({ label: LABEL[l[0]] || l[0], url: l[1] })), hasLinks: p[6].length > 0,
