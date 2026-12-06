@@ -58,25 +58,32 @@ button{font:inherit}
   <section style="background: var(--surface); border-bottom: 1px solid var(--line)">
     <div style="max-width: none; margin: 0 auto; padding: clamp(28px, 6vw, 40px) clamp(16px, 4vw, 56px) 32px">
       <h1 style="margin: 0; font-family: 'LM Display', serif; font-weight: 400; font-size: calc(clamp(33px, 7vw, 47px) * var(--text-size)); line-height: 1.1">Research &amp; publications</h1>
-      <nav aria-label="Topics" style="margin-top: 22px; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 4px 20px">
+      <div style="margin-top: 22px">
+      <div style="position: relative; margin-bottom: 12px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" style="position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--t4)"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg><input type="search" aria-label="Search publications" placeholder="Search titles, authors, venues…" value="" style="width: 100%; box-sizing: border-box; min-height: 46px; padding: 0 14px 0 42px; border: 1px solid var(--bd); border-radius: 10px; background: var(--surface); color: var(--ink); font-family: inherit; font-size: calc(17px * var(--text-size)); outline-color: var(--blue)"></div>
+      <div role="group" aria-label="Group by" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0">
+        <span style="font-size: calc(16px * var(--text-size)); color: var(--ink); margin-right: 4px">Group by</span>
         
-          <a href="#sec-1" style="display: flex; gap: 8px; align-items: baseline; padding: 5px 0; color: var(--ink); font-size: calc(16px * var(--text-size))"><span style="font-family: 'LM Mono', monospace; color: var(--blue)">[A]</span><span>Slow-Fast Dynamics</span></a>
+          
+            <button type="button" aria-pressed="true" style="min-height: 38px; padding: 0 16px; border-radius: 8px; cursor: pointer; font-size: calc(15px * var(--text-size)); border: 1px solid var(--blue); background: var(--blue); color: #fff">Type</button>
+          
+          
         
-          <a href="#sec-2" style="display: flex; gap: 8px; align-items: baseline; padding: 5px 0; color: var(--ink); font-size: calc(16px * var(--text-size))"><span style="font-family: 'LM Mono', monospace; color: var(--blue)">[B]</span><span>Hybrid Observers</span></a>
+          
+          
+            <button type="button" aria-pressed="false" style="min-height: 38px; padding: 0 16px; border-radius: 8px; cursor: pointer; font-size: calc(15px * var(--text-size)); border: 1px solid var(--bd); background: var(--surface); color: var(--ink)">Topic</button>
+          
         
-          <a href="#sec-3" style="display: flex; gap: 8px; align-items: baseline; padding: 5px 0; color: var(--ink); font-size: calc(16px * var(--text-size))"><span style="font-family: 'LM Mono', monospace; color: var(--blue)">[C]</span><span>Nonlinear Observers</span></a>
+      </div>
+      </div>
+      <nav aria-label="Contents" style="margin-top: 18px; display: flex; flex-wrap: wrap; gap: 4px 28px">
         
-          <a href="#sec-4" style="display: flex; gap: 8px; align-items: baseline; padding: 5px 0; color: var(--ink); font-size: calc(16px * var(--text-size))"><span style="font-family: 'LM Mono', monospace; color: var(--blue)">[D]</span><span>Multi-Agent Systems</span></a>
+          <a href="#type-r" style="display: flex; gap: 8px; align-items: baseline; padding: 5px 0; color: var(--ink); font-size: calc(16px * var(--text-size))"><span style="font-family: 'LM Mono', monospace; color: var(--blue)">[A]</span><span>Under review</span></a>
         
-          <a href="#sec-5" style="display: flex; gap: 8px; align-items: baseline; padding: 5px 0; color: var(--ink); font-size: calc(16px * var(--text-size))"><span style="font-family: 'LM Mono', monospace; color: var(--blue)">[E]</span><span>Interval Observers</span></a>
+          <a href="#type-b" style="display: flex; gap: 8px; align-items: baseline; padding: 5px 0; color: var(--ink); font-size: calc(16px * var(--text-size))"><span style="font-family: 'LM Mono', monospace; color: var(--blue)">[B]</span><span>Books (chapters)</span></a>
         
-          <a href="#sec-6" style="display: flex; gap: 8px; align-items: baseline; padding: 5px 0; color: var(--ink); font-size: calc(16px * var(--text-size))"><span style="font-family: 'LM Mono', monospace; color: var(--blue)">[F]</span><span>NLPV Observers</span></a>
+          <a href="#type-j" style="display: flex; gap: 8px; align-items: baseline; padding: 5px 0; color: var(--ink); font-size: calc(16px * var(--text-size))"><span style="font-family: 'LM Mono', monospace; color: var(--blue)">[C]</span><span>Journal articles</span></a>
         
-          <a href="#sec-7" style="display: flex; gap: 8px; align-items: baseline; padding: 5px 0; color: var(--ink); font-size: calc(16px * var(--text-size))"><span style="font-family: 'LM Mono', monospace; color: var(--blue)">[G]</span><span>Applications</span></a>
-        
-          <a href="#sec-8" style="display: flex; gap: 8px; align-items: baseline; padding: 5px 0; color: var(--ink); font-size: calc(16px * var(--text-size))"><span style="font-family: 'LM Mono', monospace; color: var(--blue)">[H]</span><span>Teleoperation</span></a>
-        
-          <a href="#sec-9" style="display: flex; gap: 8px; align-items: baseline; padding: 5px 0; color: var(--ink); font-size: calc(16px * var(--text-size))"><span style="font-family: 'LM Mono', monospace; color: var(--blue)">[I]</span><span>Miscellaneous</span></a>
+          <a href="#type-c" style="display: flex; gap: 8px; align-items: baseline; padding: 5px 0; color: var(--ink); font-size: calc(16px * var(--text-size))"><span style="font-family: 'LM Mono', monospace; color: var(--blue)">[D]</span><span>Conference papers</span></a>
         
       </nav>
     </div>
@@ -86,7 +93,6 @@ button{font:inherit}
 
 
     <main>
-      <div style="position: relative; margin-bottom: 14px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" style="position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--t4)"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg><input type="search" aria-label="Search publications" placeholder="Search titles, authors, venues…" value="" style="width: 100%; box-sizing: border-box; min-height: 46px; padding: 0 14px 0 42px; border: 1px solid var(--bd); border-radius: 10px; background: var(--surface); color: var(--ink); font-family: inherit; font-size: calc(17px * var(--text-size)); outline-color: var(--blue)"></div>
       <div role="group" aria-label="Filter by type" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px">
         
           
@@ -96,17 +102,17 @@ button{font:inherit}
         
           
           
-            <button type="button" aria-pressed="false" style="min-height: 44px; padding: 0 18px; border-radius: 999px; cursor: pointer; font-size: calc(15.5px * var(--text-size)); border: 1px solid var(--bd); background: var(--surface); color: var(--ink)">Journals</button>
+            <button type="button" aria-pressed="false" style="min-height: 44px; padding: 0 18px; border-radius: 999px; cursor: pointer; font-size: calc(15.5px * var(--text-size)); border: 1px solid var(--bd); background: var(--surface); color: var(--ink)">Journal articles</button>
           
         
           
           
-            <button type="button" aria-pressed="false" style="min-height: 44px; padding: 0 18px; border-radius: 999px; cursor: pointer; font-size: calc(15.5px * var(--text-size)); border: 1px solid var(--bd); background: var(--surface); color: var(--ink)">Conferences</button>
+            <button type="button" aria-pressed="false" style="min-height: 44px; padding: 0 18px; border-radius: 999px; cursor: pointer; font-size: calc(15.5px * var(--text-size)); border: 1px solid var(--bd); background: var(--surface); color: var(--ink)">Conference papers</button>
           
         
           
           
-            <button type="button" aria-pressed="false" style="min-height: 44px; padding: 0 18px; border-radius: 999px; cursor: pointer; font-size: calc(15.5px * var(--text-size)); border: 1px solid var(--bd); background: var(--surface); color: var(--ink)">Books &amp; thesis</button>
+            <button type="button" aria-pressed="false" style="min-height: 44px; padding: 0 18px; border-radius: 999px; cursor: pointer; font-size: calc(15.5px * var(--text-size)); border: 1px solid var(--bd); background: var(--surface); color: var(--ink)">Books (chapters)</button>
           
         
           
@@ -123,18 +129,35 @@ button{font:inherit}
 
       
         
-          <section id="sec-1" style="margin-top: 28px; scroll-margin-top: 124px">
+          <section id="type-r" style="margin-top: 28px; scroll-margin-top: 124px">
             <div style="display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap">
-              <h2 style="margin: 0; font-size: calc(22px * var(--text-size)); font-weight: 700; line-height: 1.25"><span style="font-family: 'LM Mono', monospace; font-weight: 400; color: var(--blue); margin-right: 10px">[A]</span>Slow-Fast Dynamics</h2>
+              <h2 style="margin: 0; font-size: calc(22px * var(--text-size)); font-weight: 700; line-height: 1.25"><span style="font-family: 'LM Mono', monospace; font-weight: 400; color: var(--blue); margin-right: 10px">[A]</span>Under review</h2>
             </div>
-            <p style="margin: 4px 0 12px; color: var(--t2); font-size: calc(16px * var(--text-size)); text-align: justify; hyphens: auto">We study the stability of nonlinear systems subject to both slow and fast time variations (hence two-time-scale). Both variations may exhibit discontinuities, encompassing switched systems as a special case. We are particularly interested in the case where the system's equilibrium moves with the variations, for which asymptotic convergence is not possible. Our main tools include averaging techniques and perturbation analysis.</p>
-            
+            <div style="height: 12px"></div>
             <div style="background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden">
               
                 <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
                   <div style="line-height: 1.35">
+                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Mixed Generalized-H₂/H∞ Unified Observer Design for a Class of Uncertain Nonlinear Parameter-Varying Systems</h3>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[F] NLPV Observers</span>
+                    
+                      <span style="margin-left: 4px; font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--surface); background: var(--ink); border-radius: 4px; padding: 0 6px; white-space: nowrap">New</span>
+                    
+                  </div>
+                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><span>Dang-Hung Ngo, The-Phong Tran, Thanh-Phong Pham, </span><b>G. Q. Bao Tran</b><span>, Shin-Yu Wu, Chih-Chiang Chen</span></div>
+                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">Under review, International Journal of Robust and Nonlinear Control</i><span style="color: var(--t4)"></span>
+                    
+                    
+                    
+                  </div>
+                  
+                  
+                </article>
+              
+                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
+                  <div style="line-height: 1.35">
                     <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Resonance May Destabilize Slow-Fast Linear Dynamics</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Under review</span>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[A] Slow-Fast Dynamics</span>
                     
                       <span style="margin-left: 4px; font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--surface); background: var(--ink); border-radius: 4px; padding: 0 6px; white-space: nowrap">New</span>
                     
@@ -151,8 +174,264 @@ button{font:inherit}
               
                 <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
                   <div style="line-height: 1.35">
+                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Robust State-Parameter Estimation in Second-Order Thévenin Batteries</h3>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[G] Applications</span>
+                    
+                      <span style="margin-left: 4px; font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--surface); background: var(--ink); border-radius: 4px; padding: 0 6px; white-space: nowrap">New</span>
+                    
+                  </div>
+                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><span>Wissam Khennoune, </span><b>G. Q. Bao Tran</b><span>, Thach Ngoc Dinh, Jérémy Van Gorp, Mathieu Moze</span></div>
+                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">Under review, European Control Conference (ECC), Brussels, Belgium</i><span style="color: var(--t4)">, Jul. 2027</span>
+                    
+                      <a href="https://arxiv.org/abs/2611.13202" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[arXiv]</a>
+                    
+                      <a href="https://github.com/wissamkh18/RSPESOTB" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[Code]</a>
+                    
+                    
+                    <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
+                  </div>
+                  
+                  
+                </article>
+              
+            </div>
+          </section>
+        
+      
+        
+          <section id="type-b" style="margin-top: 28px; scroll-margin-top: 124px">
+            <div style="display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap">
+              <h2 style="margin: 0; font-size: calc(22px * var(--text-size)); font-weight: 700; line-height: 1.25"><span style="font-family: 'LM Mono', monospace; font-weight: 400; color: var(--blue); margin-right: 10px">[B]</span>Books (chapters)</h2>
+            </div>
+            <div style="height: 12px"></div>
+            <div style="background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden">
+              
+                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
+                  <div style="line-height: 1.35">
+                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Observer Design for Hybrid Systems</h3>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[B] Hybrid Observers</span>
+                    
+                  </div>
+                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b></div>
+                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">Ph.D. dissertation</i><span style="color: var(--t4)">, Nov. 2024</span>
+                    
+                      <a href="https://hal.science/tel-04975149v1" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[HAL]</a>
+                    
+                    
+                    <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
+                  </div>
+                  
+                  
+                </article>
+              
+                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
+                  <div style="line-height: 1.35">
+                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Observer Design for Hybrid Systems with Linear Maps and Known Jump Times</h3>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[B] Hybrid Observers</span>
+                    
+                  </div>
+                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Pauline Bernard, Lorenzo Marconi</span></div>
+                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">In Hybrid and Networked Dynamical Systems, Springer, pp. 115–159</i><span style="color: var(--t4)">, Mar. 2024</span>
+                    
+                      <a href="https://link.springer.com/chapter/10.1007/978-3-031-49555-7_6" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[PDF]</a>
+                    
+                      <a href="https://minesparis-psl.hal.science/hal-04384867" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[HAL]</a>
+                    
+                    
+                    <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
+                  </div>
+                  
+                  
+                </article>
+              
+            </div>
+          </section>
+        
+      
+        
+          <section id="type-j" style="margin-top: 28px; scroll-margin-top: 124px">
+            <div style="display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap">
+              <h2 style="margin: 0; font-size: calc(22px * var(--text-size)); font-weight: 700; line-height: 1.25"><span style="font-family: 'LM Mono', monospace; font-weight: 400; color: var(--blue); margin-right: 10px">[C]</span>Journal articles</h2>
+            </div>
+            <div style="height: 12px"></div>
+            <div style="background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden">
+              
+                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
+                  <div style="line-height: 1.35">
+                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Dealing with Indistinguishability in Gluing KKL Observer Design for Hybrid Systems with Unknown Jump Times</h3>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[B] Hybrid Observers</span>
+                    
+                  </div>
+                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Valentin Alleaume, Pauline Bernard, Florent Di Meglio</span></div>
+                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">IEEE Transactions on Automatic Control</i><span style="color: var(--t4)">, Apr. 2026</span>
+                    
+                      <a href="https://ieeexplore.ieee.org/document/11500142" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[PDF]</a>
+                    
+                      <a href="https://hal.science/hal-05401221v2" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[HAL]</a>
+                    
+                    
+                    <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
+                  </div>
+                  
+                  
+                </article>
+              
+                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
+                  <div style="line-height: 1.35">
+                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Observer Design for Hybrid Systems with Partially Affine Forms and Known Jump Times: Applications to Walking Robots</h3>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[B] Hybrid Observers</span>
+                    
+                  </div>
+                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Pauline Bernard, Ricardo G. Sanfelice</span></div>
+                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">Automatica</i><span style="color: var(--t4)">, Mar. 2026</span>
+                    
+                      <a href="https://www.sciencedirect.com/science/article/pii/S000510982600227X" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[PDF, open access]</a>
+                    
+                      <a href="https://hal.science/hal-04885099v3" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[HAL, full]</a>
+                    
+                    
+                    <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
+                  </div>
+                  
+                  
+                </article>
+              
+                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
+                  <div style="line-height: 1.35">
+                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Hierarchical Estimation of Uncertainties in Multi-Rotors: A Yaw-Motion Study Using Test Bench</h3>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[G] Applications</span>
+                    
+                  </div>
+                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Binh-Minh Nguyen</span></div>
+                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">Control Engineering Practice (jointly presented at the 23rd IFAC World Congress)</i><span style="color: var(--t4)">, Feb. 2026</span>
+                    
+                      <a href="https://www.sciencedirect.com/science/article/pii/S0967066126001310" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[PDF, open access]</a>
+                    
+                      <a href="https://hal.science/hal-05531961" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[HAL]</a>
+                    
+                    
+                    <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
+                  </div>
+                  
+                  
+                </article>
+              
+                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
+                  <div style="line-height: 1.35">
+                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Systematic Interval Observer Design for Linear Systems</h3>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[E] Interval Observers</span>
+                    
+                  </div>
+                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><span style="font-family: 'LM Math', serif; font-size: 2em; line-height: 0; vertical-align: -0.02em">⋆</span><span>Thach Ngoc Dinh, </span><span style="font-family: 'LM Math', serif; font-size: 2em; line-height: 0; vertical-align: -0.02em">⋆</span><b>G. Q. Bao Tran</b><span> (co-first authors)</span></div>
+                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">Automatica</i><span style="color: var(--t4)">, Jun. 2025</span>
+                    
+                      <a href="https://www.sciencedirect.com/science/article/pii/S0005109825003723" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[PDF]</a>
+                    
+                      <a href="https://arxiv.org/abs/2405.06445v6" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[arXiv]</a>
+                    
+                    
+                    <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
+                  </div>
+                  
+                  
+                </article>
+              
+                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
+                  <div style="line-height: 1.35">
+                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">A Unified KKL-Based Interval Observer for Nonlinear Discrete-Time Systems</h3>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[E] Interval Observers</span>
+                    
+                  </div>
+                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><span style="font-family: 'LM Math', serif; font-size: 2em; line-height: 0; vertical-align: -0.02em">⋆</span><span>Thach Ngoc Dinh, </span><span style="font-family: 'LM Math', serif; font-size: 2em; line-height: 0; vertical-align: -0.02em">⋆</span><b>G. Q. Bao Tran</b><span> (co-first authors)</span></div>
+                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">IEEE Control Systems Letters (jointly presented at the 63rd IEEE Conference on Decision and Control (CDC))</i><span style="color: var(--t4)">, Apr. 2024</span>
+                    
+                      <a href="https://ieeexplore.ieee.org/document/10509601/" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[PDF]</a>
+                    
+                      <a href="https://arxiv.org/abs/2401.14505" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[arXiv]</a>
+                    
+                    
+                    <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
+                  </div>
+                  
+                  
+                </article>
+              
+                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
+                  <div style="line-height: 1.35">
+                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Arbitrarily Fast Robust KKL Observer for Nonlinear Time-Varying Discrete Systems</h3>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[C] Nonlinear Observers</span>
+                    
+                  </div>
+                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Pauline Bernard</span></div>
+                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">IEEE Transactions on Automatic Control</i><span style="color: var(--t4)">, Oct. 2023</span>
+                    
+                      <a href="https://ieeexplore.ieee.org/document/10302392" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[PDF]</a>
+                    
+                      <a href="https://hal-mines-paristech.archives-ouvertes.fr/hal-03979381" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[HAL]</a>
+                    
+                    
+                    <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
+                  </div>
+                  
+                  
+                </article>
+              
+                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
+                  <div style="line-height: 1.35">
+                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Unified Generalized H₂ Nonlinear Parameter Varying Observer: Application to Automotive Suspensions</h3>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[F] NLPV Observers</span>
+                    
+                  </div>
+                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Thanh-Phong Pham, Olivier Sename</span></div>
+                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">IEEE Control Systems Letters (jointly presented at the 61st IEEE Conference on Decision and Control (CDC))</i><span style="color: var(--t4)">, Jun. 2022</span>
+                    
+                      <a href="https://ieeexplore.ieee.org/document/9807330" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[PDF]</a>
+                    
+                      <a href="https://hal.archives-ouvertes.fr/hal-03728526" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[HAL]</a>
+                    
+                    
+                    <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
+                  </div>
+                  
+                  
+                </article>
+              
+                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
+                  <div style="line-height: 1.35">
+                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Integrated Comfort-Adaptive Cruise and Semi-Active Suspension Control for an Autonomous Vehicle: An LPV Approach</h3>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[F] NLPV Observers</span>
+                    
+                  </div>
+                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Thanh-Phong Pham, Olivier Sename, Eduarda Costa, Péter Gáspár</span></div>
+                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">Electronics</i><span style="color: var(--t4)">, Mar. 2021</span>
+                    
+                      <a href="https://www.mdpi.com/2079-9292/10/7/813/html" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[PDF]</a>
+                    
+                      <a href="https://github.com/TRAN-Gia-Quoc-Bao/Project-Comfort-Vehicle-Control" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[Code]</a>
+                    
+                    
+                    <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
+                  </div>
+                  
+                  
+                </article>
+              
+            </div>
+          </section>
+        
+      
+        
+          <section id="type-c" style="margin-top: 28px; scroll-margin-top: 124px">
+            <div style="display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap">
+              <h2 style="margin: 0; font-size: calc(22px * var(--text-size)); font-weight: 700; line-height: 1.25"><span style="font-family: 'LM Mono', monospace; font-weight: 400; color: var(--blue); margin-right: 10px">[D]</span>Conference papers</h2>
+            </div>
+            <div style="height: 12px"></div>
+            <div style="background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden">
+              
+                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
+                  <div style="line-height: 1.35">
                     <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Stability of Slow-Fast Nonlinear Dynamics: Moving Equilibrium Case</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Conference</span>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[A] Slow-Fast Dynamics</span>
                     
                       <span style="margin-left: 4px; font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--surface); background: var(--ink); border-radius: 4px; padding: 0 6px; white-space: nowrap">New</span>
                     
@@ -173,8 +452,28 @@ button{font:inherit}
               
                 <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
                   <div style="line-height: 1.35">
+                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Wave-Based Bilateral Teleoperation between Nonlinear Manipulators with Direct Contact Force Feedback</h3>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[H] Teleoperation</span>
+                    
+                      <span style="margin-left: 4px; font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--surface); background: var(--ink); border-radius: 4px; padding: 0 6px; white-space: nowrap">New</span>
+                    
+                  </div>
+                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Takanori Miyoshi, Ho Duc Tho</span></div>
+                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">65th IEEE Conference on Decision and Control (CDC), Honolulu, HI, USA</i><span style="color: var(--t4)">, Dec. 2026</span>
+                    
+                      <a href="https://arxiv.org/abs/2608.20043" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[arXiv]</a>
+                    
+                    
+                    <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
+                  </div>
+                  
+                  
+                </article>
+              
+                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
+                  <div style="line-height: 1.35">
                     <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Stability of Slow-Fast Nonlinear Dynamics: Non-Periodic Case</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Conference</span>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[A] Slow-Fast Dynamics</span>
                     
                       <span style="margin-left: 4px; font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--surface); background: var(--ink); border-radius: 4px; padding: 0 6px; white-space: nowrap">New</span>
                     
@@ -193,29 +492,18 @@ button{font:inherit}
                   
                 </article>
               
-            </div>
-          </section>
-        
-      
-        
-          <section id="sec-2" style="margin-top: 28px; scroll-margin-top: 124px">
-            <div style="display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap">
-              <h2 style="margin: 0; font-size: calc(22px * var(--text-size)); font-weight: 700; line-height: 1.25"><span style="font-family: 'LM Mono', monospace; font-weight: 400; color: var(--blue); margin-right: 10px">[B]</span>Hybrid Observers</h2>
-            </div>
-            <p style="margin: 4px 0 12px; color: var(--t2); font-size: calc(16px * var(--text-size)); text-align: justify; hyphens: auto">Hybrid systems, which combine continuous dynamics with discrete events, constitute a very general class of systems with significant practical relevance. Examples include walking robots, electrical circuits involving switching events, or friction. Observer design for hybrid systems is particularly challenging from a theoretical perspective. For instance, the jump times are generally unknown in advance, complicating the notions of observers and convergence. Moreover, observability can originate from different sources: the continuous evolution of the system, the jumps, or a combination of both.</p>
-            
-            <div style="background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden">
-              
                 <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
                   <div style="line-height: 1.35">
-                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Observer Design for Hybrid Systems</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Book / Thesis</span>
+                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Observer-Based Stabilization for Linear Multi-Agent Dynamical Systems Using Generalized Frequency Variables</h3>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[D] Multi-Agent Systems</span>
+                    
+                      <span style="margin-left: 4px; font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--surface); background: var(--ink); border-radius: 4px; padding: 0 6px; white-space: nowrap">New</span>
                     
                   </div>
-                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b></div>
-                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">Ph.D. dissertation</i><span style="color: var(--t4)">, Nov. 2024</span>
+                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Yutaka Hori, Shinji Hara</span></div>
+                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">23rd IFAC World Congress, Busan, South Korea</i><span style="color: var(--t4)">, Aug. 2026</span>
                     
-                      <a href="https://hal.science/tel-04975149v1" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[HAL]</a>
+                      <a href="https://arxiv.org/abs/2605.17715" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[arXiv]</a>
                     
                     
                     <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
@@ -226,16 +514,16 @@ button{font:inherit}
               
                 <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
                   <div style="line-height: 1.35">
-                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Observer Design for Hybrid Systems with Linear Maps and Known Jump Times</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Book / Thesis</span>
+                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Interval Observer Design Using Observability Decomposition for Detectable Linear Systems</h3>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[E] Interval Observers</span>
+                    
+                      <span style="margin-left: 4px; font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--surface); background: var(--ink); border-radius: 4px; padding: 0 6px; white-space: nowrap">New</span>
                     
                   </div>
-                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Pauline Bernard, Lorenzo Marconi</span></div>
-                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">In Hybrid and Networked Dynamical Systems, Springer, pp. 115–159</i><span style="color: var(--t4)">, Mar. 2024</span>
+                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Thach Ngoc Dinh, Zhenhua Wang</span></div>
+                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">23rd IFAC World Congress, Busan, South Korea</i><span style="color: var(--t4)">, Aug. 2026</span>
                     
-                      <a href="https://link.springer.com/chapter/10.1007/978-3-031-49555-7_6" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[PDF]</a>
-                    
-                      <a href="https://minesparis-psl.hal.science/hal-04384867" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[HAL]</a>
+                      <a href="http://arxiv.org/abs/2604.24939" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[arXiv]</a>
                     
                     
                     <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
@@ -246,36 +534,12 @@ button{font:inherit}
               
                 <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
                   <div style="line-height: 1.35">
-                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Dealing with Indistinguishability in Gluing KKL Observer Design for Hybrid Systems with Unknown Jump Times</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Journal</span>
+                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Towards Parameter and Unknown Input Estimation for Multi-Rotors</h3>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[G] Applications</span>
                     
                   </div>
-                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Valentin Alleaume, Pauline Bernard, Florent Di Meglio</span></div>
-                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">IEEE Transactions on Automatic Control</i><span style="color: var(--t4)">, Apr. 2026</span>
-                    
-                      <a href="https://ieeexplore.ieee.org/document/11500142" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[PDF]</a>
-                    
-                      <a href="https://hal.science/hal-05401221v2" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[HAL]</a>
-                    
-                    
-                    <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
-                  </div>
-                  
-                  
-                </article>
-              
-                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
-                  <div style="line-height: 1.35">
-                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Observer Design for Hybrid Systems with Partially Affine Forms and Known Jump Times: Applications to Walking Robots</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Journal</span>
-                    
-                  </div>
-                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Pauline Bernard, Ricardo G. Sanfelice</span></div>
-                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">Automatica</i><span style="color: var(--t4)">, Mar. 2026</span>
-                    
-                      <a href="https://www.sciencedirect.com/science/article/pii/S000510982600227X" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[PDF, open access]</a>
-                    
-                      <a href="https://hal.science/hal-04885099v3" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[HAL, full]</a>
+                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Binh-Minh Nguyen</span></div>
+                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">SICE International Symposium on Control Systems (ISCS), Osaka, Japan</i><span style="color: var(--t4)">, Mar. 2025</span>
                     
                     
                     <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
@@ -287,7 +551,7 @@ button{font:inherit}
                 <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
                   <div style="line-height: 1.35">
                     <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Towards Gluing KKL Observer for Hybrid Systems with Unknown Jump Times</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Conference</span>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[B] Hybrid Observers</span>
                     
                   </div>
                   <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Sergio Garcia, Pauline Bernard, Florent Di Meglio, Ricardo G. Sanfelice</span></div>
@@ -306,8 +570,30 @@ button{font:inherit}
               
                 <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
                   <div style="line-height: 1.35">
+                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Constructible Canonical Form and High-Gain Observer in Discrete Time</h3>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[C] Nonlinear Observers</span>
+                    
+                  </div>
+                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Pauline Bernard, Vincent Andrieu, Daniele Astolfi</span></div>
+                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">63rd IEEE Conference on Decision and Control (CDC), Milan, Italy</i><span style="color: var(--t4)">, Dec. 2024</span>
+                    
+                      <a href="https://ieeexplore.ieee.org/document/10885959" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[PDF]</a>
+                    
+                      <a href="https://hal.science/hal-04685007" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[HAL, full]</a>
+                    
+                    
+                      <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--red); text-decoration: underline; text-underline-offset: 2px">[Erratum]</button>
+                    
+                    <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
+                  </div>
+                  
+                  
+                </article>
+              
+                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
+                  <div style="line-height: 1.35">
                     <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Observer Design for Hybrid Systems: Applications to Robotics and Hybrid Dynamics</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Conference</span>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[B] Hybrid Observers</span>
                     
                   </div>
                   <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Pauline Bernard, Florent Di Meglio, Ricardo G. Sanfelice</span></div>
@@ -322,8 +608,28 @@ button{font:inherit}
               
                 <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
                   <div style="line-height: 1.35">
+                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Fault Estimation Observers for the Vehicle Suspension with a Varying Chassis Mass</h3>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[F] NLPV Observers</span>
+                    
+                  </div>
+                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Thanh-Phong Pham, Olivier Sename</span></div>
+                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">12th IFAC SAFEPROCESS, Ferrara, Italy</i><span style="color: var(--t4)">, Jun. 2024</span>
+                    
+                      <a href="https://www.sciencedirect.com/science/article/pii/S240589632400291X" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[PDF]</a>
+                    
+                      <a href="https://hal.science/hal-04547667" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[HAL]</a>
+                    
+                    
+                    <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
+                  </div>
+                  
+                  
+                </article>
+              
+                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
+                  <div style="line-height: 1.35">
                     <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Kalman-Like Observer for Hybrid Systems with Linear Maps and Known Jump Times</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Conference</span>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[B] Hybrid Observers</span>
                     
                   </div>
                   <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Pauline Bernard</span></div>
@@ -343,7 +649,7 @@ button{font:inherit}
                 <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
                   <div style="line-height: 1.35">
                     <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Coupling Flow and Jump Observers for Hybrid Systems with Known Jump Times</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Conference</span>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[B] Hybrid Observers</span>
                     
                   </div>
                   <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Pauline Bernard, Ricardo G. Sanfelice</span></div>
@@ -363,7 +669,7 @@ button{font:inherit}
                 <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
                   <div style="line-height: 1.35">
                     <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Observer Design based on Observability Decomposition for Hybrid Systems with Linear Maps and Known Jump Times</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Conference</span>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[B] Hybrid Observers</span>
                     
                   </div>
                   <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Pauline Bernard, Florent Di Meglio, Lorenzo Marconi</span></div>
@@ -380,264 +686,10 @@ button{font:inherit}
                   
                 </article>
               
-            </div>
-          </section>
-        
-      
-        
-          <section id="sec-3" style="margin-top: 28px; scroll-margin-top: 124px">
-            <div style="display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap">
-              <h2 style="margin: 0; font-size: calc(22px * var(--text-size)); font-weight: 700; line-height: 1.25"><span style="font-family: 'LM Mono', monospace; font-weight: 400; color: var(--blue); margin-right: 10px">[C]</span>Nonlinear Observers</h2>
-            </div>
-            <p style="margin: 4px 0 12px; color: var(--t2); font-size: calc(16px * var(--text-size)); text-align: justify; hyphens: auto">Nonlinear systems encompass a broad class of dynamical behaviors but complicate the design of globally stable and robust observers. In particular, nonlinearities prevent the direct application of standard linear observer techniques and make convergence guarantees difficult to establish over large regions of the state space. These works develop observer designs for fully nonlinear systems, with global stability and robustness guarantees in the presence of uncertainties. Applications include electrical machines.</p>
-            
-            <div style="background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden">
-              
-                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
-                  <div style="line-height: 1.35">
-                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Arbitrarily Fast Robust KKL Observer for Nonlinear Time-Varying Discrete Systems</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Journal</span>
-                    
-                  </div>
-                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Pauline Bernard</span></div>
-                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">IEEE Transactions on Automatic Control</i><span style="color: var(--t4)">, Oct. 2023</span>
-                    
-                      <a href="https://ieeexplore.ieee.org/document/10302392" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[PDF]</a>
-                    
-                      <a href="https://hal-mines-paristech.archives-ouvertes.fr/hal-03979381" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[HAL]</a>
-                    
-                    
-                    <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
-                  </div>
-                  
-                  
-                </article>
-              
-                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
-                  <div style="line-height: 1.35">
-                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Constructible Canonical Form and High-Gain Observer in Discrete Time</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Conference</span>
-                    
-                  </div>
-                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Pauline Bernard, Vincent Andrieu, Daniele Astolfi</span></div>
-                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">63rd IEEE Conference on Decision and Control (CDC), Milan, Italy</i><span style="color: var(--t4)">, Dec. 2024</span>
-                    
-                      <a href="https://ieeexplore.ieee.org/document/10885959" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[PDF]</a>
-                    
-                      <a href="https://hal.science/hal-04685007" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[HAL, full]</a>
-                    
-                    
-                      <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--red); text-decoration: underline; text-underline-offset: 2px">[Erratum]</button>
-                    
-                    <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
-                  </div>
-                  
-                  
-                </article>
-              
-            </div>
-          </section>
-        
-      
-        
-          <section id="sec-4" style="margin-top: 28px; scroll-margin-top: 124px">
-            <div style="display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap">
-              <h2 style="margin: 0; font-size: calc(22px * var(--text-size)); font-weight: 700; line-height: 1.25"><span style="font-family: 'LM Mono', monospace; font-weight: 400; color: var(--blue); margin-right: 10px">[D]</span>Multi-Agent Systems</h2>
-            </div>
-            <p style="margin: 4px 0 12px; color: var(--t2); font-size: calc(16px * var(--text-size)); text-align: justify; hyphens: auto">We study controller and observer design for linear networks using generalized frequency variables.</p>
-            
-            <div style="background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden">
-              
-                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
-                  <div style="line-height: 1.35">
-                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Observer-Based Stabilization for Linear Multi-Agent Dynamical Systems Using Generalized Frequency Variables</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Conference</span>
-                    
-                      <span style="margin-left: 4px; font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--surface); background: var(--ink); border-radius: 4px; padding: 0 6px; white-space: nowrap">New</span>
-                    
-                  </div>
-                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Yutaka Hori, Shinji Hara</span></div>
-                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">23rd IFAC World Congress, Busan, South Korea</i><span style="color: var(--t4)">, Aug. 2026</span>
-                    
-                      <a href="https://arxiv.org/abs/2605.17715" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[arXiv]</a>
-                    
-                    
-                    <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
-                  </div>
-                  
-                  
-                </article>
-              
-            </div>
-          </section>
-        
-      
-        
-          <section id="sec-5" style="margin-top: 28px; scroll-margin-top: 124px">
-            <div style="display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap">
-              <h2 style="margin: 0; font-size: calc(22px * var(--text-size)); font-weight: 700; line-height: 1.25"><span style="font-family: 'LM Mono', monospace; font-weight: 400; color: var(--blue); margin-right: 10px">[E]</span>Interval Observers</h2>
-            </div>
-            <p style="margin: 4px 0 12px; color: var(--t2); font-size: calc(16px * var(--text-size)); text-align: justify; hyphens: auto">Interval observers provide element-wise lower and upper bounds on the state of a system rather than a single asymptotic estimate. More precisely, they construct two trajectories that enclose the actual state despite the presence of uncertainties, which is particularly useful when accurate pointwise state estimation cannot be ensured. Interval observers are applied to robust control, fault detection and isolation, safety monitoring, and verification.</p>
-            
-              <p style="margin: -6px 0 14px; font-size: calc(14.5px * var(--text-size)); color: var(--t4)"><span style="font-family: 'LM Math', serif; font-size: 2em; line-height: 0; vertical-align: -0.02em">⋆</span> Equal contribution (co-first authors)</p>
-            
-            <div style="background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden">
-              
-                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
-                  <div style="line-height: 1.35">
-                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Systematic Interval Observer Design for Linear Systems</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Journal</span>
-                    
-                  </div>
-                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><span style="font-family: 'LM Math', serif; font-size: 2em; line-height: 0; vertical-align: -0.02em">⋆</span><span>Thach Ngoc Dinh, </span><span style="font-family: 'LM Math', serif; font-size: 2em; line-height: 0; vertical-align: -0.02em">⋆</span><b>G. Q. Bao Tran</b></div>
-                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">Automatica</i><span style="color: var(--t4)">, Jun. 2025</span>
-                    
-                      <a href="https://www.sciencedirect.com/science/article/pii/S0005109825003723" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[PDF]</a>
-                    
-                      <a href="https://arxiv.org/abs/2405.06445v6" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[arXiv]</a>
-                    
-                    
-                    <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
-                  </div>
-                  
-                  
-                </article>
-              
-                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
-                  <div style="line-height: 1.35">
-                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">A Unified KKL-Based Interval Observer for Nonlinear Discrete-Time Systems</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Journal</span>
-                    
-                  </div>
-                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><span style="font-family: 'LM Math', serif; font-size: 2em; line-height: 0; vertical-align: -0.02em">⋆</span><span>Thach Ngoc Dinh, </span><span style="font-family: 'LM Math', serif; font-size: 2em; line-height: 0; vertical-align: -0.02em">⋆</span><b>G. Q. Bao Tran</b></div>
-                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">IEEE Control Systems Letters (jointly presented at the 63rd IEEE Conference on Decision and Control (CDC))</i><span style="color: var(--t4)">, Apr. 2024</span>
-                    
-                      <a href="https://ieeexplore.ieee.org/document/10509601/" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[PDF]</a>
-                    
-                      <a href="https://arxiv.org/abs/2401.14505" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[arXiv]</a>
-                    
-                    
-                    <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
-                  </div>
-                  
-                  
-                </article>
-              
-                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
-                  <div style="line-height: 1.35">
-                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Interval Observer Design Using Observability Decomposition for Detectable Linear Systems</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Conference</span>
-                    
-                      <span style="margin-left: 4px; font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--surface); background: var(--ink); border-radius: 4px; padding: 0 6px; white-space: nowrap">New</span>
-                    
-                  </div>
-                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Thach Ngoc Dinh, Zhenhua Wang</span></div>
-                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">23rd IFAC World Congress, Busan, South Korea</i><span style="color: var(--t4)">, Aug. 2026</span>
-                    
-                      <a href="http://arxiv.org/abs/2604.24939" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[arXiv]</a>
-                    
-                    
-                    <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
-                  </div>
-                  
-                  
-                </article>
-              
-            </div>
-          </section>
-        
-      
-        
-          <section id="sec-6" style="margin-top: 28px; scroll-margin-top: 124px">
-            <div style="display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap">
-              <h2 style="margin: 0; font-size: calc(22px * var(--text-size)); font-weight: 700; line-height: 1.25"><span style="font-family: 'LM Mono', monospace; font-weight: 400; color: var(--blue); margin-right: 10px">[F]</span>NLPV Observers</h2>
-            </div>
-            <p style="margin: 4px 0 12px; color: var(--t2); font-size: calc(16px * var(--text-size)); text-align: justify; hyphens: auto">These works mostly stem from research projects conducted during my Master’s studies. They primarily focus on estimation methods for a class of Nonlinear Parameter-Varying (NLPV) systems, with illustrative applications to semi-active automotive suspension systems. I refer to these systems as linear-like, as despite their having some nonlinearities, the proposed techniques rely largely on linear system properties.</p>
-            
-            <div style="background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden">
-              
-                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
-                  <div style="line-height: 1.35">
-                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Mixed Generalized-H₂/H∞ Unified Observer Design for a Class of Uncertain Nonlinear Parameter-Varying Systems</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Under review</span>
-                    
-                      <span style="margin-left: 4px; font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--surface); background: var(--ink); border-radius: 4px; padding: 0 6px; white-space: nowrap">New</span>
-                    
-                  </div>
-                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><span>Dang-Hung Ngo, The-Phong Tran, Thanh-Phong Pham, </span><b>G. Q. Bao Tran</b><span>, Shin-Yu Wu, Chih-Chiang Chen</span></div>
-                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">Under review, International Journal of Robust and Nonlinear Control</i><span style="color: var(--t4)"></span>
-                    
-                    
-                    
-                  </div>
-                  
-                  
-                </article>
-              
-                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
-                  <div style="line-height: 1.35">
-                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Unified Generalized H₂ Nonlinear Parameter Varying Observer: Application to Automotive Suspensions</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Journal</span>
-                    
-                  </div>
-                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Thanh-Phong Pham, Olivier Sename</span></div>
-                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">IEEE Control Systems Letters (jointly presented at the 61st IEEE Conference on Decision and Control (CDC))</i><span style="color: var(--t4)">, Jun. 2022</span>
-                    
-                      <a href="https://ieeexplore.ieee.org/document/9807330" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[PDF]</a>
-                    
-                      <a href="https://hal.archives-ouvertes.fr/hal-03728526" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[HAL]</a>
-                    
-                    
-                    <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
-                  </div>
-                  
-                  
-                </article>
-              
-                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
-                  <div style="line-height: 1.35">
-                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Integrated Comfort-Adaptive Cruise and Semi-Active Suspension Control for an Autonomous Vehicle: An LPV Approach</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Journal</span>
-                    
-                  </div>
-                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Thanh-Phong Pham, Olivier Sename, Eduarda Costa, Péter Gáspár</span></div>
-                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">Electronics</i><span style="color: var(--t4)">, Mar. 2021</span>
-                    
-                      <a href="https://www.mdpi.com/2079-9292/10/7/813/html" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[PDF]</a>
-                    
-                      <a href="https://github.com/TRAN-Gia-Quoc-Bao/Project-Comfort-Vehicle-Control" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[Code]</a>
-                    
-                    
-                    <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
-                  </div>
-                  
-                  
-                </article>
-              
-                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
-                  <div style="line-height: 1.35">
-                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Fault Estimation Observers for the Vehicle Suspension with a Varying Chassis Mass</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Conference</span>
-                    
-                  </div>
-                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Thanh-Phong Pham, Olivier Sename</span></div>
-                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">12th IFAC SAFEPROCESS, Ferrara, Italy</i><span style="color: var(--t4)">, Jun. 2024</span>
-                    
-                      <a href="https://www.sciencedirect.com/science/article/pii/S240589632400291X" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[PDF]</a>
-                    
-                      <a href="https://hal.science/hal-04547667" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[HAL]</a>
-                    
-                    
-                    <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
-                  </div>
-                  
-                  
-                </article>
-              
                 <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
                   <div style="line-height: 1.35">
                     <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Non Linear Parameter Varying Observer based on Descriptor Modeling for Damper Fault Estimation</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Conference</span>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[F] NLPV Observers</span>
                     
                   </div>
                   <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><span>Thanh-Phong Pham, Olivier Sename, </span><b>G. Q. Bao Tran</b></div>
@@ -655,7 +707,7 @@ button{font:inherit}
                 <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
                   <div style="line-height: 1.35">
                     <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Multi-Objective Grid-Based Lipschitz NLPV PI Observer for Damper Fault Estimation</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Conference</span>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[F] NLPV Observers</span>
                     
                   </div>
                   <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Thanh-Phong Pham, Olivier Sename</span></div>
@@ -673,7 +725,7 @@ button{font:inherit}
                 <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
                   <div style="line-height: 1.35">
                     <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Multi-Objective Unified qLPV Observer: Application to a Semi-Active Suspension System</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Conference</span>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[F] NLPV Observers</span>
                     
                   </div>
                   <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Thanh-Phong Pham, Olivier Sename</span></div>
@@ -691,7 +743,7 @@ button{font:inherit}
                 <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
                   <div style="line-height: 1.35">
                     <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">H∞ Observer for Road Profile Estimation in an Automotive Semi-Active Suspension System Using Two Accelerometers</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Conference</span>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[F] NLPV Observers</span>
                     
                   </div>
                   <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><span>Thanh-Phong Pham, Olivier Sename, Cao Tho Phan, </span><b>G. Q. Bao Tran</b></div>
@@ -708,127 +760,10 @@ button{font:inherit}
                   
                 </article>
               
-            </div>
-          </section>
-        
-      
-        
-          <section id="sec-7" style="margin-top: 28px; scroll-margin-top: 124px">
-            <div style="display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap">
-              <h2 style="margin: 0; font-size: calc(22px * var(--text-size)); font-weight: 700; line-height: 1.25"><span style="font-family: 'LM Mono', monospace; font-weight: 400; color: var(--blue); margin-right: 10px">[G]</span>Applications</h2>
-            </div>
-            <p style="margin: 4px 0 12px; color: var(--t2); font-size: calc(16px * var(--text-size)); text-align: justify; hyphens: auto">These works result from collaborations with colleagues on state and uncertainty estimation—encompassing unknown parameters, disturbances, and faults—in multi-rotor systems and batteries. The multi-rotor works are supported by experimental validation using a drone test bench at The University of Tokyo.</p>
-            
-            <div style="background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden">
-              
-                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
-                  <div style="line-height: 1.35">
-                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Hierarchical Estimation of Uncertainties in Multi-Rotors: A Yaw-Motion Study Using Test Bench</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Journal</span>
-                    
-                  </div>
-                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Binh-Minh Nguyen</span></div>
-                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">Control Engineering Practice (jointly presented at the 23rd IFAC World Congress)</i><span style="color: var(--t4)">, Feb. 2026</span>
-                    
-                      <a href="https://www.sciencedirect.com/science/article/pii/S0967066126001310" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[PDF, open access]</a>
-                    
-                      <a href="https://hal.science/hal-05531961" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[HAL]</a>
-                    
-                    
-                    <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
-                  </div>
-                  
-                  
-                </article>
-              
-                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
-                  <div style="line-height: 1.35">
-                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Robust State-Parameter Estimation in Second-Order Thévenin Batteries</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Under review</span>
-                    
-                      <span style="margin-left: 4px; font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--surface); background: var(--ink); border-radius: 4px; padding: 0 6px; white-space: nowrap">New</span>
-                    
-                  </div>
-                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><span>Wissam Khennoune, </span><b>G. Q. Bao Tran</b><span>, Thach Ngoc Dinh, Jérémy Van Gorp, Mathieu Moze</span></div>
-                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">Under review, European Control Conference (ECC), Brussels, Belgium</i><span style="color: var(--t4)">, Jul. 2027</span>
-                    
-                      <a href="https://arxiv.org/abs/2611.13202" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[arXiv]</a>
-                    
-                      <a href="https://github.com/wissamkh18/RSPESOTB" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[Code]</a>
-                    
-                    
-                    <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
-                  </div>
-                  
-                  
-                </article>
-              
-                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
-                  <div style="line-height: 1.35">
-                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Towards Parameter and Unknown Input Estimation for Multi-Rotors</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Conference</span>
-                    
-                  </div>
-                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Binh-Minh Nguyen</span></div>
-                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">SICE International Symposium on Control Systems (ISCS), Osaka, Japan</i><span style="color: var(--t4)">, Mar. 2025</span>
-                    
-                    
-                    <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
-                  </div>
-                  
-                  
-                </article>
-              
-            </div>
-          </section>
-        
-      
-        
-          <section id="sec-8" style="margin-top: 28px; scroll-margin-top: 124px">
-            <div style="display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap">
-              <h2 style="margin: 0; font-size: calc(22px * var(--text-size)); font-weight: 700; line-height: 1.25"><span style="font-family: 'LM Mono', monospace; font-weight: 400; color: var(--blue); margin-right: 10px">[H]</span>Teleoperation</h2>
-            </div>
-            <p style="margin: 4px 0 12px; color: var(--t2); font-size: calc(16px * var(--text-size)); text-align: justify; hyphens: auto">We address stability and transmission conditions in teleoperation systems with delays.</p>
-            
-            <div style="background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden">
-              
-                <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
-                  <div style="line-height: 1.35">
-                    <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Wave-Based Bilateral Teleoperation between Nonlinear Manipulators with Direct Contact Force Feedback</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Conference</span>
-                    
-                      <span style="margin-left: 4px; font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--surface); background: var(--ink); border-radius: 4px; padding: 0 6px; white-space: nowrap">New</span>
-                    
-                  </div>
-                  <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Takanori Miyoshi, Ho Duc Tho</span></div>
-                  <div style="margin-top: 1px; font-size: calc(15.5px * var(--text-size))"><i style="color: var(--red)">65th IEEE Conference on Decision and Control (CDC), Honolulu, HI, USA</i><span style="color: var(--t4)">, Dec. 2026</span>
-                    
-                      <a href="https://arxiv.org/abs/2608.20043" style="margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px" target="_blank" rel="noopener">[arXiv]</a>
-                    
-                    
-                    <button type="button" aria-expanded="false" style="margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px">[Cite]</button>
-                  </div>
-                  
-                  
-                </article>
-              
-            </div>
-          </section>
-        
-      
-        
-          <section id="sec-9" style="margin-top: 28px; scroll-margin-top: 124px">
-            <div style="display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap">
-              <h2 style="margin: 0; font-size: calc(22px * var(--text-size)); font-weight: 700; line-height: 1.25"><span style="font-family: 'LM Mono', monospace; font-weight: 400; color: var(--blue); margin-right: 10px">[I]</span>Miscellaneous</h2>
-            </div>
-            <p style="margin: 4px 0 12px; color: var(--t2); font-size: calc(16px * var(--text-size)); text-align: justify; hyphens: auto">These works stem from research projects conducted during my Master’s studies and are grouped here as they do not fall into the main research themes.</p>
-            
-            <div style="background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden">
-              
                 <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
                   <div style="line-height: 1.35">
                     <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">NMPC Through qLPV Embedding: A Tutorial Review of Different Approaches</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Conference</span>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[I] Miscellaneous</span>
                     
                   </div>
                   <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><span>Marcelo Menezes Morato, </span><b>G. Q. Bao Tran</b><span>, Guilherme N. G. dos Reis, Julio E. Normey-Rico, Olivier Sename</span></div>
@@ -846,7 +781,7 @@ button{font:inherit}
                 <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
                   <div style="line-height: 1.35">
                     <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Surface Electromyography-Controlled Vehicle Braking Assistance System Using Deep Learning</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Conference</span>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[I] Miscellaneous</span>
                     
                   </div>
                   <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Zheng Wang, Yusuke Koge, Kimihiko Nakano</span></div>
@@ -866,7 +801,7 @@ button{font:inherit}
                 <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
                   <div style="line-height: 1.35">
                     <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Adaptive Speed Control of an Autonomous Vehicle with a Comfort Objective</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Conference</span>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[I] Miscellaneous</span>
                     
                   </div>
                   <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><b>G. Q. Bao Tran</b><span>, Olivier Sename, Péter Gáspár, Balázs Németh, Eduarda Costa</span></div>
@@ -884,7 +819,7 @@ button{font:inherit}
                 <article style="padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4">
                   <div style="line-height: 1.35">
                     <h3 style="display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35">Definition of a Reference Speed of an Autonomous Vehicle with a Comfort Objective</h3>
-                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">Conference</span>
+                    <span style="font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap">[I] Miscellaneous</span>
                     
                   </div>
                   <div style="margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)"><span>Eduarda Costa, Thanh-Phong Pham, Olivier Sename, </span><b>G. Q. Bao Tran</b><span>, Trong Tu Do, Péter Gáspár</span></div>
@@ -988,7 +923,7 @@ button{font:inherit}
   root.DCEngine = { parse: parse, render: render };
 })(typeof window !== "undefined" ? window : globalThis);
 </script>
-<script>window.__TPL__ = "<div class=\"th {{themeClass}}\" style=\"min-height: 100vh; background: var(--bg); color: var(--ink); font-family: 'LM Roman', 'LM Math', 'Latin Modern Sans', 'CMU Sans Serif', 'Helvetica Neue', Arial, sans-serif; font-size: calc(17px * var(--text-size)); line-height: 1.5; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; overflow-wrap: break-word\">\n\n  <header style=\"position: sticky; top: 0; z-index: 20; background: var(--surface); border-bottom: 1px solid var(--line)\">\n    <div style=\"max-width: none; margin: 0 auto; padding: 0 clamp(16px, 4vw, 56px); min-height: 64px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px\">\n      <a href=\"/\" style=\"color: var(--ink); font-weight: 700; font-size: calc(19px * var(--text-size))\">G. Q. Bao Tran</a>\n      <nav aria-label=\"Site\" style=\"display: flex; flex-wrap: wrap; gap: 4px; align-items: center\">\n        <a href=\"/\" style=\"color: var(--t3); padding: 10px 14px; border-radius: 8px\">Homepage</a>\n        <a href=\"/about-me\" style=\"color: var(--t3); padding: 10px 14px; border-radius: 8px\">About me</a>\n        <a href=\"/publications\" aria-current=\"page\" style=\"color: var(--ink); padding: 10px 14px; border-radius: 8px; background: var(--chip); font-weight: 700\">Research &amp; publications</a>\n      <button type=\"button\" onClick=\"{{toggleTheme}}\" aria-label=\"{{themeLabel}}\" title=\"{{themeLabel}}\" style=\"min-width: 44px; min-height: 44px; margin-left: 6px; padding: 0 10px; border: 1px solid var(--bd); border-radius: 8px; background: var(--surface); color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; justify-content: center\"><sc-if value=\"{{isDark}}\" hint-placeholder-val=\"{{ false }}\"><svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\"><circle cx=\"12\" cy=\"12\" r=\"4.5\"></circle><path d=\"M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4\"></path></svg></sc-if><sc-if value=\"{{isLight}}\" hint-placeholder-val=\"{{ true }}\"><svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z\"></path></svg></sc-if></button>\n      </nav>\n    </div>\n  </header>\n\n  <section style=\"background: var(--surface); border-bottom: 1px solid var(--line)\">\n    <div style=\"max-width: none; margin: 0 auto; padding: clamp(28px, 6vw, 40px) clamp(16px, 4vw, 56px) 32px\">\n      <h1 style=\"margin: 0; font-family: 'LM Display', serif; font-weight: 400; font-size: calc(clamp(33px, 7vw, 47px) * var(--text-size)); line-height: 1.1\">Research &amp; publications</h1>\n      <nav aria-label=\"Topics\" style=\"margin-top: 22px; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 4px 20px\">\n        <sc-for list=\"{{toc}}\" as=\"t\" hint-placeholder-count=\"9\">\n          <a href=\"#{{t.id}}\" style=\"display: flex; gap: 8px; align-items: baseline; padding: 5px 0; color: var(--ink); font-size: calc(16px * var(--text-size))\"><span style=\"font-family: 'LM Mono', monospace; color: var(--blue)\">[{{t.letter}}]</span><span>{{t.short}}</span></a>\n        </sc-for>\n      </nav>\n    </div>\n  </section>\n\n  <div style=\"max-width: none; margin: 0 auto; padding: 28px clamp(16px, 4vw, 56px) 80px\">\n\n\n    <main>\n      <div style=\"position: relative; margin-bottom: 14px\"><svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" style=\"position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--t4)\"><circle cx=\"11\" cy=\"11\" r=\"6.5\"></circle><path d=\"M16 16l4.5 4.5\"></path></svg><input type=\"search\" aria-label=\"Search publications\" placeholder=\"Search titles, authors, venues…\" value=\"{{query}}\" onChange=\"{{onSearch}}\" style=\"width: 100%; box-sizing: border-box; min-height: 46px; padding: 0 14px 0 42px; border: 1px solid var(--bd); border-radius: 10px; background: var(--surface); color: var(--ink); font-family: inherit; font-size: calc(17px * var(--text-size)); outline-color: var(--blue)\"></div>\n      <div role=\"group\" aria-label=\"Filter by type\" style=\"display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px\">\n        <sc-for list=\"{{filters}}\" as=\"f\" hint-placeholder-count=\"5\">\n          <sc-if value=\"{{f.on}}\" hint-placeholder-val=\"{{ false }}\">\n            <button type=\"button\" onClick=\"{{f.pick}}\" aria-pressed=\"true\" style=\"min-height: 44px; padding: 0 18px; border-radius: 999px; cursor: pointer; font-size: calc(15.5px * var(--text-size)); border: 1px solid var(--ink); background: var(--ink); color: var(--surface)\">{{f.label}}</button>\n          </sc-if>\n          <sc-if value=\"{{f.off}}\" hint-placeholder-val=\"{{ true }}\">\n            <button type=\"button\" onClick=\"{{f.pick}}\" aria-pressed=\"false\" style=\"min-height: 44px; padding: 0 18px; border-radius: 999px; cursor: pointer; font-size: calc(15.5px * var(--text-size)); border: 1px solid var(--bd); background: var(--surface); color: var(--ink)\">{{f.label}}</button>\n          </sc-if>\n        </sc-for>\n      </div>\n\n      <sc-for list=\"{{sections}}\" as=\"s\" hint-placeholder-count=\"9\">\n        <sc-if value=\"{{s.show}}\" hint-placeholder-val=\"{{ true }}\">\n          <section id=\"{{s.id}}\" style=\"margin-top: 28px; scroll-margin-top: 124px\">\n            <div style=\"display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap\">\n              <h2 style=\"margin: 0; font-size: calc(22px * var(--text-size)); font-weight: 700; line-height: 1.25\"><span style=\"font-family: 'LM Mono', monospace; font-weight: 400; color: var(--blue); margin-right: 10px\">[{{s.letter}}]</span>{{s.short}}</h2>\n            </div>\n            <p style=\"margin: 4px 0 12px; color: var(--t2); font-size: calc(16px * var(--text-size)); text-align: justify; hyphens: auto\">{{s.desc}}</p>\n            <sc-if value=\"{{s.star}}\" hint-placeholder-val=\"{{ false }}\">\n              <p style=\"margin: -6px 0 14px; font-size: calc(14.5px * var(--text-size)); color: var(--t4)\"><span style=\"font-family: 'LM Math', serif; font-size: 2em; line-height: 0; vertical-align: -0.02em\">⋆</span> Equal contribution (co-first authors)</p>\n            </sc-if>\n            <div style=\"background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden\">\n              <sc-for list=\"{{s.items}}\" as=\"p\" hint-placeholder-count=\"3\">\n                <article style=\"padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4\">\n                  <div style=\"line-height: 1.35\">\n                    <h3 style=\"display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35\">{{p.title}}</h3>\n                    <span style=\"font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap\">{{p.kind}}</span>\n                    <sc-if value=\"{{p.isNew}}\" hint-placeholder-val=\"{{ false }}\">\n                      <span style=\"margin-left: 4px; font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--surface); background: var(--ink); border-radius: 4px; padding: 0 6px; white-space: nowrap\">New</span>\n                    </sc-if>\n                  </div>\n                  <div style=\"margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)\"><sc-for list=\"{{p.a1s}}\" as=\"g\" hint-placeholder-count=\"1\"><sc-if value=\"{{g.star}}\" hint-placeholder-val=\"{{ false }}\"><span style=\"font-family: 'LM Math', serif; font-size: 2em; line-height: 0; vertical-align: -0.02em\">⋆</span></sc-if><sc-if value=\"{{g.text}}\" hint-placeholder-val=\"{{ true }}\"><span>{{g.t}}</span></sc-if></sc-for><b>{{p.me}}</b><sc-for list=\"{{p.a2s}}\" as=\"g\" hint-placeholder-count=\"1\"><sc-if value=\"{{g.star}}\" hint-placeholder-val=\"{{ false }}\"><span style=\"font-family: 'LM Math', serif; font-size: 2em; line-height: 0; vertical-align: -0.02em\">⋆</span></sc-if><sc-if value=\"{{g.text}}\" hint-placeholder-val=\"{{ true }}\"><span>{{g.t}}</span></sc-if></sc-for></div>\n                  <div style=\"margin-top: 1px; font-size: calc(15.5px * var(--text-size))\"><i style=\"color: var(--red)\">{{p.venue}}</i><span style=\"color: var(--t4)\">{{p.dateSuffix}}</span>\n                    <sc-for list=\"{{p.links}}\" as=\"l\" hint-placeholder-count=\"2\">\n                      <a href=\"{{l.url}}\" style=\"margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px\">[{{l.label}}]</a>\n                    </sc-for>\n                    <sc-if value=\"{{p.hasNote}}\" hint-placeholder-val=\"{{ false }}\">\n                      <button type=\"button\" onClick=\"{{p.toggle}}\" aria-expanded=\"{{p.expanded}}\" style=\"margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--red); text-decoration: underline; text-underline-offset: 2px\">[Erratum]</button>\n                    </sc-if>\n                    <sc-if value=\"{{p.hasCite}}\" hint-placeholder-val=\"{{ true }}\"><button type=\"button\" onClick=\"{{p.toggleCite}}\" aria-expanded=\"{{p.citeExpanded}}\" style=\"margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px\">[Cite]</button></sc-if>\n                  </div>\n                  <sc-if value=\"{{p.showCite}}\" hint-placeholder-val=\"{{ false }}\">\n                    <div style=\"margin-top: 6px; position: relative\">\n                      <pre style=\"margin: 0; padding: 10px 12px; padding-right: 84px; background: var(--chip); border: 1px solid var(--line); border-radius: 8px; overflow-x: auto; font-family: 'LM Mono', monospace; font-size: calc(12.5px * var(--text-size)); line-height: 1.45; color: var(--ink); white-space: pre\">{{p.bib}}</pre>\n                      <button type=\"button\" onClick=\"{{p.copyCite}}\" style=\"position: absolute; top: 6px; right: 6px; min-height: 32px; padding: 0 10px; border: 1px solid var(--bd); border-radius: 6px; background: var(--surface); color: var(--ink); cursor: pointer; font-family: inherit; font-size: calc(13px * var(--text-size))\">{{p.copyLabel}}</button>\n                    </div>\n                  </sc-if>\n                  <sc-if value=\"{{p.showNote}}\" hint-placeholder-val=\"{{ false }}\">\n                    <p style=\"margin: 4px 0 0; font-size: calc(14px * var(--text-size)); color: var(--t2)\">{{p.note}}</p>\n                  </sc-if>\n                </article>\n              </sc-for>\n            </div>\n          </section>\n        </sc-if>\n      </sc-for>\n\n      <sc-if value=\"{{empty}}\" hint-placeholder-val=\"{{ false }}\">\n        <p style=\"margin: 40px 0 0; text-align: center; color: var(--t4)\">No matching publications.</p>\n      </sc-if>\n    </main>\n  </div>\n\n  <footer style=\"background: var(--surface); border-top: 1px solid var(--line)\">\n    <div style=\"max-width: none; margin: 0 auto; padding: 22px clamp(16px, 4vw, 56px); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-size: calc(15px * var(--text-size)); color: var(--t4)\">\n      <span>© G. Q. Bao Tran</span>\n      <a href=\"https://scholar.google.fr/citations?user=4ni8hNUAAAAJ&amp;hl=en&amp;authuser=1\">Full list on Google Scholar</a>\n    </div>\n  </footer>\n</div>";
+<script>window.__TPL__ = "<div class=\"th {{themeClass}}\" style=\"min-height: 100vh; background: var(--bg); color: var(--ink); font-family: 'LM Roman', 'LM Math', 'Latin Modern Sans', 'CMU Sans Serif', 'Helvetica Neue', Arial, sans-serif; font-size: calc(17px * var(--text-size)); line-height: 1.5; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; overflow-wrap: break-word\">\n\n  <header style=\"position: sticky; top: 0; z-index: 20; background: var(--surface); border-bottom: 1px solid var(--line)\">\n    <div style=\"max-width: none; margin: 0 auto; padding: 0 clamp(16px, 4vw, 56px); min-height: 64px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px\">\n      <a href=\"/\" style=\"color: var(--ink); font-weight: 700; font-size: calc(19px * var(--text-size))\">G. Q. Bao Tran</a>\n      <nav aria-label=\"Site\" style=\"display: flex; flex-wrap: wrap; gap: 4px; align-items: center\">\n        <a href=\"/\" style=\"color: var(--t3); padding: 10px 14px; border-radius: 8px\">Homepage</a>\n        <a href=\"/about-me\" style=\"color: var(--t3); padding: 10px 14px; border-radius: 8px\">About me</a>\n        <a href=\"/publications\" aria-current=\"page\" style=\"color: var(--ink); padding: 10px 14px; border-radius: 8px; background: var(--chip); font-weight: 700\">Research &amp; publications</a>\n      <button type=\"button\" onClick=\"{{toggleTheme}}\" aria-label=\"{{themeLabel}}\" title=\"{{themeLabel}}\" style=\"min-width: 44px; min-height: 44px; margin-left: 6px; padding: 0 10px; border: 1px solid var(--bd); border-radius: 8px; background: var(--surface); color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; justify-content: center\"><sc-if value=\"{{isDark}}\" hint-placeholder-val=\"{{ false }}\"><svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\"><circle cx=\"12\" cy=\"12\" r=\"4.5\"></circle><path d=\"M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4\"></path></svg></sc-if><sc-if value=\"{{isLight}}\" hint-placeholder-val=\"{{ true }}\"><svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z\"></path></svg></sc-if></button>\n      </nav>\n    </div>\n  </header>\n\n  <section style=\"background: var(--surface); border-bottom: 1px solid var(--line)\">\n    <div style=\"max-width: none; margin: 0 auto; padding: clamp(28px, 6vw, 40px) clamp(16px, 4vw, 56px) 32px\">\n      <h1 style=\"margin: 0; font-family: 'LM Display', serif; font-weight: 400; font-size: calc(clamp(33px, 7vw, 47px) * var(--text-size)); line-height: 1.1\">Research &amp; publications</h1>\n      <div style=\"margin-top: 22px\">\n      <div style=\"position: relative; margin-bottom: 12px\"><svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" style=\"position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--t4)\"><circle cx=\"11\" cy=\"11\" r=\"6.5\"></circle><path d=\"M16 16l4.5 4.5\"></path></svg><input type=\"search\" aria-label=\"Search publications\" placeholder=\"Search titles, authors, venues…\" value=\"{{query}}\" onChange=\"{{onSearch}}\" style=\"width: 100%; box-sizing: border-box; min-height: 46px; padding: 0 14px 0 42px; border: 1px solid var(--bd); border-radius: 10px; background: var(--surface); color: var(--ink); font-family: inherit; font-size: calc(17px * var(--text-size)); outline-color: var(--blue)\"></div>\n      <div role=\"group\" aria-label=\"Group by\" style=\"display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0\">\n        <span style=\"font-size: calc(16px * var(--text-size)); color: var(--ink); margin-right: 4px\">Group by</span>\n        <sc-for list=\"{{groups}}\" as=\"g\" hint-placeholder-count=\"2\">\n          <sc-if value=\"{{g.on}}\" hint-placeholder-val=\"{{ false }}\">\n            <button type=\"button\" onClick=\"{{g.pick}}\" aria-pressed=\"true\" style=\"min-height: 38px; padding: 0 16px; border-radius: 8px; cursor: pointer; font-size: calc(15px * var(--text-size)); border: 1px solid var(--blue); background: var(--blue); color: #fff\">{{g.label}}</button>\n          </sc-if>\n          <sc-if value=\"{{g.off}}\" hint-placeholder-val=\"{{ true }}\">\n            <button type=\"button\" onClick=\"{{g.pick}}\" aria-pressed=\"false\" style=\"min-height: 38px; padding: 0 16px; border-radius: 8px; cursor: pointer; font-size: calc(15px * var(--text-size)); border: 1px solid var(--bd); background: var(--surface); color: var(--ink)\">{{g.label}}</button>\n          </sc-if>\n        </sc-for>\n      </div>\n      </div>\n      <nav aria-label=\"Contents\" style=\"margin-top: 18px; display: flex; flex-wrap: wrap; gap: 4px 28px\">\n        <sc-for list=\"{{toc}}\" as=\"t\" hint-placeholder-count=\"9\">\n          <a href=\"#{{t.id}}\" style=\"display: flex; gap: 8px; align-items: baseline; padding: 5px 0; color: var(--ink); font-size: calc(16px * var(--text-size))\"><sc-if value=\"{{t.hasLetter}}\" hint-placeholder-val=\"{{ true }}\"><span style=\"font-family: 'LM Mono', monospace; color: var(--blue)\">[{{t.letter}}]</span></sc-if><span>{{t.short}}</span></a>\n        </sc-for>\n      </nav>\n    </div>\n  </section>\n\n  <div style=\"max-width: none; margin: 0 auto; padding: 28px clamp(16px, 4vw, 56px) 80px\">\n\n\n    <main>\n      <div role=\"group\" aria-label=\"Filter by type\" style=\"display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px\">\n        <sc-for list=\"{{filters}}\" as=\"f\" hint-placeholder-count=\"5\">\n          <sc-if value=\"{{f.on}}\" hint-placeholder-val=\"{{ false }}\">\n            <button type=\"button\" onClick=\"{{f.pick}}\" aria-pressed=\"true\" style=\"min-height: 44px; padding: 0 18px; border-radius: 999px; cursor: pointer; font-size: calc(15.5px * var(--text-size)); border: 1px solid var(--ink); background: var(--ink); color: var(--surface)\">{{f.label}}</button>\n          </sc-if>\n          <sc-if value=\"{{f.off}}\" hint-placeholder-val=\"{{ true }}\">\n            <button type=\"button\" onClick=\"{{f.pick}}\" aria-pressed=\"false\" style=\"min-height: 44px; padding: 0 18px; border-radius: 999px; cursor: pointer; font-size: calc(15.5px * var(--text-size)); border: 1px solid var(--bd); background: var(--surface); color: var(--ink)\">{{f.label}}</button>\n          </sc-if>\n        </sc-for>\n      </div>\n\n      <sc-for list=\"{{sections}}\" as=\"s\" hint-placeholder-count=\"9\">\n        <sc-if value=\"{{s.show}}\" hint-placeholder-val=\"{{ true }}\">\n          <section id=\"{{s.id}}\" style=\"margin-top: 28px; scroll-margin-top: 124px\">\n            <div style=\"display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap\">\n              <h2 style=\"margin: 0; font-size: calc(22px * var(--text-size)); font-weight: 700; line-height: 1.25\"><sc-if value=\"{{s.hasLetter}}\" hint-placeholder-val=\"{{ true }}\"><span style=\"font-family: 'LM Mono', monospace; font-weight: 400; color: var(--blue); margin-right: 10px\">[{{s.letter}}]</span></sc-if>{{s.short}}</h2>\n            </div>\n            <sc-if value=\"{{s.hasDesc}}\" hint-placeholder-val=\"{{ true }}\"><p style=\"margin: 4px 0 12px; color: var(--t2); font-size: calc(16px * var(--text-size)); text-align: justify; hyphens: auto\">{{s.desc}}</p></sc-if><sc-if value=\"{{s.noDesc}}\" hint-placeholder-val=\"{{ false }}\"><div style=\"height: 12px\"></div></sc-if>\n            <div style=\"background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden\">\n              <sc-for list=\"{{s.items}}\" as=\"p\" hint-placeholder-count=\"3\">\n                <article style=\"padding: 11px clamp(12px, 3vw, 18px); border-top: 1px solid var(--line2); line-height: 1.4\">\n                  <div style=\"line-height: 1.35\">\n                    <h3 style=\"display: inline; margin: 0 6px 0 0; font-size: calc(16px * var(--text-size)); font-weight: 700; line-height: 1.35\">{{p.title}}</h3>\n                    <span style=\"font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--t3); background: var(--chip); border-radius: 4px; padding: 0 6px; white-space: nowrap\">{{p.chip}}</span>\n                    <sc-if value=\"{{p.isNew}}\" hint-placeholder-val=\"{{ false }}\">\n                      <span style=\"margin-left: 4px; font-family: 'LM Caps', serif; font-size: calc(13px * var(--text-size)); color: var(--surface); background: var(--ink); border-radius: 4px; padding: 0 6px; white-space: nowrap\">New</span>\n                    </sc-if>\n                  </div>\n                  <div style=\"margin-top: 2px; font-size: calc(15.5px * var(--text-size)); color: var(--blue)\"><sc-for list=\"{{p.a1s}}\" as=\"g\" hint-placeholder-count=\"1\"><sc-if value=\"{{g.star}}\" hint-placeholder-val=\"{{ false }}\"><span style=\"font-family: 'LM Math', serif; font-size: 2em; line-height: 0; vertical-align: -0.02em\">⋆</span></sc-if><sc-if value=\"{{g.text}}\" hint-placeholder-val=\"{{ true }}\"><span>{{g.t}}</span></sc-if></sc-for><b>{{p.me}}</b><sc-for list=\"{{p.a2s}}\" as=\"g\" hint-placeholder-count=\"1\"><sc-if value=\"{{g.star}}\" hint-placeholder-val=\"{{ false }}\"><span style=\"font-family: 'LM Math', serif; font-size: 2em; line-height: 0; vertical-align: -0.02em\">⋆</span></sc-if><sc-if value=\"{{g.text}}\" hint-placeholder-val=\"{{ true }}\"><span>{{g.t}}</span></sc-if></sc-for><sc-if value=\"{{p.hasStar}}\" hint-placeholder-val=\"{{ false }}\"><span> (co-first authors)</span></sc-if></div>\n                  <div style=\"margin-top: 1px; font-size: calc(15.5px * var(--text-size))\"><i style=\"color: var(--red)\">{{p.venue}}</i><span style=\"color: var(--t4)\">{{p.dateSuffix}}</span>\n                    <sc-for list=\"{{p.links}}\" as=\"l\" hint-placeholder-count=\"2\">\n                      <a href=\"{{l.url}}\" style=\"margin-left: 8px; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--ink); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px\">[{{l.label}}]</a>\n                    </sc-for>\n                    <sc-if value=\"{{p.hasNote}}\" hint-placeholder-val=\"{{ false }}\">\n                      <button type=\"button\" onClick=\"{{p.toggle}}\" aria-expanded=\"{{p.expanded}}\" style=\"margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--red); text-decoration: underline; text-underline-offset: 2px\">[Erratum]</button>\n                    </sc-if>\n                    <sc-if value=\"{{p.hasCite}}\" hint-placeholder-val=\"{{ true }}\"><button type=\"button\" onClick=\"{{p.toggleCite}}\" aria-expanded=\"{{p.citeExpanded}}\" style=\"margin-left: 8px; padding: 0; border: 0; background: none; cursor: pointer; font-family: 'LM Mono', monospace; font-size: calc(13.5px * var(--text-size)); color: var(--blue); text-decoration: underline; text-decoration-color: var(--bd2); text-underline-offset: 2px\">[Cite]</button></sc-if>\n                  </div>\n                  <sc-if value=\"{{p.showCite}}\" hint-placeholder-val=\"{{ false }}\">\n                    <div style=\"margin-top: 6px; position: relative\">\n                      <pre style=\"margin: 0; padding: 10px 12px; padding-right: 84px; background: var(--chip); border: 1px solid var(--line); border-radius: 8px; overflow-x: auto; font-family: 'LM Mono', monospace; font-size: calc(12.5px * var(--text-size)); line-height: 1.45; color: var(--ink); white-space: pre\">{{p.bib}}</pre>\n                      <button type=\"button\" onClick=\"{{p.copyCite}}\" style=\"position: absolute; top: 6px; right: 6px; min-height: 32px; padding: 0 10px; border: 1px solid var(--bd); border-radius: 6px; background: var(--surface); color: var(--ink); cursor: pointer; font-family: inherit; font-size: calc(13px * var(--text-size))\">{{p.copyLabel}}</button>\n                    </div>\n                  </sc-if>\n                  <sc-if value=\"{{p.showNote}}\" hint-placeholder-val=\"{{ false }}\">\n                    <p style=\"margin: 4px 0 0; font-size: calc(14px * var(--text-size)); color: var(--t2)\">{{p.note}}</p>\n                  </sc-if>\n                </article>\n              </sc-for>\n            </div>\n          </section>\n        </sc-if>\n      </sc-for>\n\n      <sc-if value=\"{{empty}}\" hint-placeholder-val=\"{{ false }}\">\n        <p style=\"margin: 40px 0 0; text-align: center; color: var(--t4)\">No matching publications.</p>\n      </sc-if>\n    </main>\n  </div>\n\n  <footer style=\"background: var(--surface); border-top: 1px solid var(--line)\">\n    <div style=\"max-width: none; margin: 0 auto; padding: 22px clamp(16px, 4vw, 56px); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-size: calc(15px * var(--text-size)); color: var(--t4)\">\n      <span>© G. Q. Bao Tran</span>\n      <a href=\"https://scholar.google.fr/citations?user=4ni8hNUAAAAJ&amp;hl=en&amp;authuser=1\">Full list on Google Scholar</a>\n    </div>\n  </footer>\n</div>";
 class DCLogic { constructor(p) { this.props = p || {}; this.state = {}; }
   setState(o) { this.state = Object.assign({}, this.state, typeof o === "function" ? o(this.state) : o); window.__repaint__(); }
   forceUpdate() { window.__repaint__(); } }
@@ -1055,7 +990,8 @@ const KIND = { b: "Book / Thesis", j: "Journal", c: "Conference" };
 const cap = (t) => t.charAt(0).toUpperCase() + t.slice(1);
 const LABEL = { "pdf": "PDF", "hal": "HAL", "code": "Code", "pdf, open access": "PDF, open access", "hal, full": "HAL, full" };
 const ME = "G. Q. Bao Tran";
-const FILTERS = [["all","All"],["j","Journals"],["c","Conferences"],["b","Books & thesis"],["r","Under review"],["new","New"]];
+const TYPES = [["r","Under review"],["b","Books (chapters)"],["j","Journal articles"],["c","Conference papers"]];
+const FILTERS = [["all","All"],["j","Journal articles"],["c","Conference papers"],["b","Books (chapters)"],["r","Under review"],["new","New"]];
 const THEME_KEY = "gqbt-theme";
 const readTheme = () => { try { const v = localStorage.getItem(THEME_KEY); if (v === "dark" || v === "light") return v; } catch (e) {} try { if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) return "dark"; } catch (e) {} return "light"; };
 const readStored = () => { try { return localStorage.getItem(THEME_KEY); } catch (e) { return null; } };
@@ -1103,18 +1039,20 @@ class Component extends DCLogic {
       toggleTheme: () => { const n = d ? "light" : "dark"; writeTheme(n); this.setState({ theme: n }); } };
   }
 
-  constructor(props) { super(props); this.state = { filter: "all", open: {}, cite: {}, copied: null, theme: readTheme(), query: "" }; }
+  constructor(props) { super(props); this.state = { group: "type", filter: "all", open: {}, cite: {}, copied: null, theme: readTheme(), query: "" }; }
   renderVals() {
     const f = this.state.filter;
     const q = norm(this.state.query).trim();
     let n = 0, shown = 0;
-    const sections = DATA.map((s, i) => {
+    const byType = this.state.group === "type";
+    const topicSections = DATA.map((s, i) => {
       const items = s[2].map((p) => {
         n += 1;
-        const k = p[2].indexOf(ME);
+        const au = p[2];
+        const k = au.indexOf(ME);
         return {
           n, kind: /^under review/i.test(p[4]) ? "Under review" : KIND[p[0]], isNew: !!p[1], type: /^under review/i.test(p[4]) ? "r" : p[0],
-          a1: k < 0 ? p[2] : p[2].slice(0, k), me: k < 0 ? "" : ME, a2: k < 0 ? "" : p[2].slice(k + ME.length), a1s: STARSEG(k < 0 ? p[2] : p[2].slice(0, k)), a2s: STARSEG(k < 0 ? "" : p[2].slice(k + ME.length)),
+          a1: k < 0 ? au : au.slice(0, k), me: k < 0 ? "" : ME, a2: k < 0 ? "" : au.slice(k + ME.length), a1s: STARSEG(k < 0 ? au : au.slice(0, k)), a2s: STARSEG(k < 0 ? "" : au.slice(k + ME.length)),
           title: p[3], venue: cap(p[4]), date: p[5], dateSuffix: p[5] ? ", " + p[5] : "",
           links: p[6].map((l) => ({ label: LABEL[l[0]] || l[0], url: l[1] })), hasLinks: p[6].length > 0,
           bib: BIBS[n - 1], hasCite: !(/^under review/i.test(p[4]) && !p[6].some((l) => /arxiv\.org/i.test(l[1]))), showCite: !!this.state.cite[n], citeExpanded: this.state.cite[n] ? "true" : "false",
@@ -1124,16 +1062,27 @@ class Component extends DCLogic {
           hasNote: !!p[7], note: p[7] || "", showNote: !!p[7] && !!this.state.open[n], expanded: this.state.open[n] ? "true" : "false", toggle: ((k) => () => this.setState({ open: { ...this.state.open, [k]: !this.state.open[k] } }))(n)
         };
       }).filter((p) => (f === "all" || (f === "new" ? p.isNew : p.type === f)) && (!q || norm(p.title + " " + p.a1 + p.me + p.a2 + " " + p.venue + " " + p.date).includes(q)));
+      items.forEach((p) => { p.topic = "[" + LETTERS[i] + "] " + SHORT[i]; p.chip = byType ? p.topic : p.kind; p.hasStar = p.a1.includes("⋆") || p.a2.includes("⋆"); });
       shown += items.length;
-      return { id: "sec-" + (i + 1), letter: LETTERS[i], short: SHORT[i], num: String(i + 1), title: s[0], desc: s[1], star: !!s[3], items, show: items.length > 0, countLabel: items.length + (items.length === 1 ? " paper" : " papers") };
+      return { id: "sec-" + (i + 1), letter: LETTERS[i], hasLetter: true, short: SHORT[i], num: String(i + 1), title: s[0], desc: s[1], hasDesc: true, noDesc: false, star: !!s[3], items, show: items.length > 0 };
     });
-    const toc = DATA.map((s, i) => ({ id: "sec-" + (i + 1), letter: LETTERS[i], short: SHORT[i] }));
+    let sections = topicSections, toc = DATA.map((s, i) => ({ id: "sec-" + (i + 1), letter: LETTERS[i], hasLetter: true, short: SHORT[i] }));
+    if (byType) {
+      const all = topicSections.flatMap((s) => s.items);
+      const key = (d) => { const m = /^(\w{3})\w*\.? (\d{4})$/.exec(d || ""); return m ? +m[2] * 12 + "JanFebMarAprMayJunJulAugSepOctNovDec".indexOf(m[1]) / 3 : 1e9; };
+      sections = TYPES.map(([t, name], ti) => {
+        const items = all.filter((p) => p.type === t).sort((a, b) => key(b.date) - key(a.date));
+        return { id: "type-" + t, letter: LETTERS[ti], hasLetter: true, short: name, desc: "", hasDesc: false, noDesc: true, star: items.some((p) => p.hasStar), items, show: items.length > 0 };
+      });
+      toc = TYPES.filter(([t]) => all.some((p) => p.type === t) || true).map(([t, name], ti) => ({ id: "type-" + t, letter: LETTERS[ti], hasLetter: true, short: name }));
+    }
+    const groups = [["type", "Type"], ["topic", "Topic"]].map(([k, label]) => ({ label, on: this.state.group === k, off: this.state.group !== k, pick: () => this.setState({ group: k }) }));
     const filters = FILTERS.map(([key, label]) => {
       const on = key === f;
       return { label, on, off: !on, pick: () => this.setState({ filter: key }) };
     });
     const newCount = String(DATA.reduce((a, s) => a + s[2].filter((p) => p[1]).length, 0));
-    return { ...this.themeVals(), sections, toc, filters, newCount, empty: shown === 0, query: this.state.query, onSearch: (e) => this.setState({ query: e.target.value }) };
+    return { ...this.themeVals(), sections, toc, filters, groups, newCount, empty: shown === 0, query: this.state.query, onSearch: (e) => this.setState({ query: e.target.value }) };
   }
 }
 
