@@ -54,8 +54,8 @@ html{scroll-padding-top:72px}
 <div>
 <p class="kick">IEEE CDC 2026 · Meet the Faculty Candidates · interactive edition</p>
 <h1>Seeing inside systems that jump, switch, and cooperate</h1>
-<p class="sub">Hybrid · nonlinear · multi-agent: stability, estimation, and control with guarantees. Every picture below is a live simulation you can poke.</p>
-<nav class="nav" aria-label="Sections"><a href="#hybrid">Hybrid</a><a href="#nonlinear">Nonlinear</a><a href="#timescale">Multi-time-scale</a><a href="#agents">Multi-agent</a><a href="#estimation">Estimation</a><a href="#apps">Applications</a><a href="#plans">Next plans</a></nav>
+<p class="sub">Hybrid · nonlinear · multi-agent: stability, estimation, and control with guarantees.<span class="long"> Every picture below is a live simulation you can poke.</span> <span class="ovonly">Click any panel to zoom in and play.</span></p>
+<nav class="nav" aria-label="Sections"><a href="#overview">Overview</a><a href="#hybrid">Hybrid</a><a href="#nonlinear">Nonlinear</a><a href="#timescale">Multi-time-scale</a><a href="#agents">Multi-agent</a><a href="#estimation">Estimation</a><a href="#apps">Applications</a><a href="#plans">Next plans</a><a href="#highlights">Highlights</a></nav>
 </div>
 <div class="who"><b>G. Q. Bao Tran</b>University of Illinois Urbana-Champaign<br><a href="https://www.tran-gia-quoc-bao.com">tran-gia-quoc-bao.com</a> · <a href="https://www.tran-gia-quoc-bao.com/publications">publications</a><br>baotran@illinois.edu</div>
 </div>
@@ -80,7 +80,157 @@ html{scroll-padding-top:72px}
 .legend i.e{border-top:3px dashed var(--c-acc)}.legend i.d{border-top:5px solid var(--c-acc)}
 @media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
 </style>
+
+<style>
+.ov{padding:clamp(18px,2.4vw,28px) 0 clamp(28px,4vw,48px)}
+.ovhint{color:var(--mute);font-size:15px;margin:0 0 14px}
+.ovgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(260px,300px);grid-template-areas:"a b c s" "d e f s";gap:16px}
+.pn{background:var(--panel);border-radius:16px;padding:14px 14px 12px;display:flex;flex-direction:column;gap:10px;cursor:pointer;border:1.5px solid transparent;transition:transform .18s,box-shadow .18s,border-color .18s;outline:none}
+.pn:hover,.pn:focus-visible{transform:translateY(-3px);box-shadow:0 10px 28px rgba(19,41,75,.16);border-color:var(--c-acc)}
+.pn h3{font-size:20px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.pn h3 .go{font-size:13px;font-weight:500;color:var(--c-acc);white-space:nowrap}
+.pn .mf{background:var(--card);border-radius:12px;border:1px solid var(--line);overflow:hidden;display:grid;gap:0}
+.pn .mf.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.pn .mf.two>div+div{border-left:1px solid var(--line)}
+.pn .fig{height:clamp(190px,17vw,230px);pointer-events:none}
+.pn .cap{font-size:13px;color:var(--mute);text-align:center;padding:2px 6px 6px}
+.pn .papers .chip{font-size:13px;min-height:32px;padding:6px 10px}
+.side{grid-area:s;display:flex;flex-direction:column;gap:16px}
+.hlp{background:var(--card);border:1px solid var(--line);border-top:5px solid #e84a27;border-radius:16px;padding:14px 16px}
+.hlp h3,.npl h3{font-size:20px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:baseline}
+.hlp ul{list-style:none;margin:0;padding:0;display:grid;gap:7px;font-size:14px;line-height:1.4}
+.hlp li b{font-weight:700}
+.hlp .aw{background:light-dark(#fff3ef,#2a1a16);border-radius:8px;padding:6px 8px}
+.hlp a,.npl a{color:var(--c-main);font-weight:500;text-underline-offset:2px}
+.npl{background:var(--navy);color:#fff;border-radius:16px;padding:14px 14px 12px;display:flex;flex-direction:column;gap:10px;flex:1}
+.npl h3 .go,.hlp h3 .go{font-size:13px;font-weight:500;color:#ff9b7d;cursor:pointer}
+.hlp h3 .go{color:var(--c-acc)}
+.npc{background:#fff;color:#16213a;border-radius:10px;border-top:4px solid #e84a27;padding:8px 10px}
+.npc b{font-size:14px;display:block;margin-bottom:4px}
+.npc svg{width:100%;height:auto;display:block;max-height:120px}
+.npc .fig{height:84px}
+.side .pn{padding:0;background:none;border:0}.side .pn:hover,.side .pn:focus-visible{box-shadow:none;transform:none}
+.side .pn:hover>div,.side .pn:focus-visible>div{box-shadow:0 10px 28px rgba(19,41,75,.18);outline:1.5px solid var(--c-acc)}
+#ovA{grid-area:a}#ovB{grid-area:b}#ovC{grid-area:c}#ovD{grid-area:d}#ovE{grid-area:e}#ovF{grid-area:f}
+@media(max-width:1180px){.ovgrid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"a b" "c d" "e f" "s s"}.side{flex-direction:row;flex-wrap:wrap}.side>*{flex:1 1 300px}}
+@media(max-width:680px){.ovgrid{grid-template-columns:1fr;grid-template-areas:"a" "b" "c" "d" "e" "f" "s"}.side{flex-direction:column}}
+/* landscape screen: overview fits exactly one screen, like the printed poster */
+@media (min-width:1000px) and (min-aspect-ratio:5/4){
+body[data-view=overview]{height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden}
+body[data-view=overview] footer{display:none}
+.mast{flex:0 0 auto;border-bottom-width:5px}
+.mast .wrap{max-width:none;padding:clamp(10px,1.4vh,18px) 1.6vw clamp(16px,2.4vh,26px);align-items:center}
+.kick{font-size:clamp(11px,1.5vh,14px);margin-bottom:2px;letter-spacing:.06em;text-transform:uppercase}
+.mast h1{font-size:clamp(24px,4.2vh,44px)}
+.mast .sub{font-size:clamp(12px,1.7vh,16px);margin-top:4px}
+body .mast .sub .long{display:none}
+.nav{display:none}
+.who{font-size:clamp(12px,1.6vh,15px);line-height:1.35}
+.who b{font-size:clamp(18px,2.6vh,26px)}
+.waves{height:18px}
+body[data-view=overview] main{display:none}
+body[data-view=overview] #overview{flex:1 1 auto;min-height:0;max-width:none;margin:0;width:100%;box-sizing:border-box;padding:clamp(8px,1.4vh,16px) 1.6vw;display:flex;flex-direction:column}
+body[data-view=overview] .ovhint{display:none}
+body[data-view=overview] .ovgrid{flex:1 1 auto;min-height:0;grid-template-rows:minmax(0,1fr) minmax(0,1fr);gap:clamp(8px,1.2vh,14px);grid-template-columns:repeat(3,minmax(0,1fr)) minmax(250px,21vw)}
+body[data-view=overview] .pn{min-height:0;padding:clamp(8px,1.1vh,12px) 12px;gap:clamp(5px,.8vh,9px)}
+body[data-view=overview] .pn h3{font-size:clamp(16px,2.1vh,21px)}
+body[data-view=overview] .pn .mf{flex:1 1 auto;min-height:0}
+body[data-view=overview] .pn .mf>div{display:flex;flex-direction:column;min-height:0}
+body[data-view=overview] .pn .fig{height:auto;flex:1 1 auto;min-height:0}
+body[data-view=overview] .pn .cap{font-size:clamp(11px,1.4vh,13px);padding-bottom:4px}
+body[data-view=overview] .pn .papers{flex-wrap:nowrap;overflow:hidden}
+body[data-view=overview] .pn .papers .chip{font-size:clamp(11px,1.4vh,13px);min-height:0;padding:clamp(3px,.6vh,6px) 9px}
+body[data-view=overview] .side{min-height:0;gap:clamp(8px,1.2vh,14px)}
+body[data-view=overview] .side>.pn{padding:0;min-height:0;display:flex}
+body[data-view=overview] .side>.pn:first-child{flex:0 0 auto}body[data-view=overview] .side>.pn:last-child{flex:1 1 auto}
+body[data-view=overview] .side>.pn>div{flex:1;min-height:0}
+body[data-view=overview] .hlp{padding:clamp(8px,1.1vh,12px) 14px}
+body[data-view=overview] .hlp h3,body[data-view=overview] .npl h3{font-size:clamp(16px,2.1vh,20px);margin-bottom:4px}
+body[data-view=overview] .hlp ul{font-size:clamp(11px,1.45vh,14px);gap:clamp(2px,.5vh,6px);line-height:1.3}
+body[data-view=overview] .hlp .aw{padding:3px 8px}
+body[data-view=overview] .npl{padding:clamp(8px,1.1vh,12px) 12px;gap:clamp(5px,.8vh,8px);display:flex;flex-direction:column}
+body[data-view=overview] .npc{padding:5px 8px;flex:1 1 0;min-height:0;display:flex;flex-direction:column}
+body[data-view=overview] .npc b{font-size:clamp(11px,1.45vh,14px);margin-bottom:2px}
+body[data-view=overview] .npc>div{flex:1;min-height:0;display:flex}
+body[data-view=overview] .npc svg{max-height:100%;width:100%;height:100%}
+body[data-view=overview] .npc .fig{height:auto;flex:1}
+}
+.npb{list-style:disc;margin:0;padding:0 0 0 1.2em;display:flex;flex-direction:column;justify-content:center;gap:clamp(10px,2.6vh,26px);flex:1;min-height:0;color:#e84a27}
+.npb li{cursor:pointer;line-height:1.25}
+.npb li::marker{color:#e84a27}
+.npb a{color:#fff!important;font-weight:600!important;font-size:clamp(14px,2.5vh,22px);text-decoration:none}
+.npb a:hover{text-decoration:underline}
+body:not([data-view=overview]) .plans{padding-top:16px}
+.pcard.solo{grid-column:1/-1;max-width:900px;width:100%;margin:0 auto;padding:22px}
+.pcard.solo h3{font-size:28px}.pcard.solo p{font-size:17px}
+.pcard.solo .fig{height:clamp(260px,40vh,420px)!important}
+.backbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding-top:16px;padding-bottom:4px}
+.backbar a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);text-decoration:none;font-weight:500}
+.backbar a.next{border-color:transparent;background:var(--c-soft)}
+[hidden]{display:none!important}
+body[data-view=overview] main{display:none}
+body:not([data-view=overview]) #overview{display:none}
+body:not([data-view=overview]) .ovonly{display:none}
+.card.solo{grid-column:1/-1}
+body:not([data-view=overview]) .labs{padding-top:12px}body:not([data-view=overview]) .labs .cards{margin-top:0}body:not([data-view=overview]) .hero{padding-top:16px}
+.card.solo .fig{height:clamp(260px,min(42vw,52vh),460px)}
+.card.solo .duo .fig{height:clamp(240px,min(36vw,44vh),420px)}
+::view-transition-old(zoom),::view-transition-new(zoom){animation-duration:.42s;animation-timing-function:cubic-bezier(.2,.7,.2,1);height:100%;object-fit:cover}
+::view-transition-group(zoom){animation-duration:.42s;animation-timing-function:cubic-bezier(.2,.7,.2,1)}
+.mast{view-transition-name:mast}
+</style>
+<section class="ov wrap" id="overview" aria-label="Poster overview">
+<p class="ovhint">The whole poster, alive. Click any panel to zoom in and play with it.</p>
+<div class="ovgrid">
+<div class="pn" id="ovA" data-go="hybrid" role="link" tabindex="0" aria-label="Open hybrid systems">
+<h3>Hybrid systems <span class="go">Play ›</span></h3>
+<div class="mf"><div><div class="fig"><canvas id="mHy" aria-hidden="true"></canvas></div><div class="cap">bouncing ball: flow in C, jump in D, observer in orange</div></div></div>
+<div class="papers"><a class="chip" href="https://ieeexplore.ieee.org/document/11500142">IEEE TAC 2026</a><a class="chip" href="https://www.sciencedirect.com/science/article/pii/S000510982600227X">Automatica 2026</a></div></div>
+<div class="pn" id="ovB" data-go="nonlinear" role="link" tabindex="0" aria-label="Open nonlinear systems">
+<h3>Nonlinear systems <span class="go">Play ›</span></h3>
+<div class="mf"><div><div class="fig"><canvas id="mNL" aria-hidden="true"></canvas></div><div class="cap">limit cycle and multiple equilibria</div></div></div>
+<div class="papers"><a class="chip" href="https://ieeexplore.ieee.org/document/10302392">IEEE TAC 2023</a><a class="chip" href="https://ieeexplore.ieee.org/document/10885959">IEEE CDC 2024</a></div></div>
+<div class="pn" id="ovC" data-go="timescale" role="link" tabindex="0" aria-label="Open multi-time-scale systems">
+<h3>Multi-time-scale systems <span class="go">Play ›</span></h3>
+<div class="mf"><div><div class="fig"><canvas id="mTS" aria-hidden="true"></canvas></div><div class="cap">fast switching rides on a slow average</div></div></div>
+<div class="papers"><a class="chip" href="https://arxiv.org/abs/2609.23851">IEEE CDC 2026</a><a class="chip" href="https://www.sciencedirect.com/science/article/pii/S240589632600131X">MTNS 2026</a></div></div>
+<div class="pn" id="ovD" data-go="agents" role="link" tabindex="0" aria-label="Open multi-agent systems">
+<h3>Multi-agent systems <span class="go">Play ›</span></h3>
+<div class="mf two"><div><div class="fig"><canvas id="mCart" aria-hidden="true"></canvas></div><div class="cap">cyclic network</div></div><div><div class="fig"><canvas id="mMA" aria-hidden="true"></canvas></div><div class="cap">drone fleet</div></div></div>
+<div class="papers"><span class="chip sub">Automatica (submitted)</span><a class="chip" href="https://arxiv.org/abs/2605.17715">IFAC WC 2026</a></div></div>
+<div class="pn" id="ovE" data-go="estimation" role="link" tabindex="0" aria-label="Open estimation">
+<h3>Estimation <span class="go">Play ›</span></h3>
+<div class="mf two"><div><div class="fig"><canvas id="mKz" aria-hidden="true"></canvas></div><div class="cap">KKL: z = T(x)</div></div><div><div class="fig"><canvas id="mES" aria-hidden="true"></canvas></div><div class="cap">interval observer</div></div></div>
+<div class="papers"><a class="chip" href="https://www.sciencedirect.com/science/article/pii/S0005109825003723">Automatica 2025</a><a class="chip" href="https://ieeexplore.ieee.org/document/10509601/">IEEE L-CSS 2024</a></div></div>
+<div class="pn" id="ovF" data-go="apps" role="link" tabindex="0" aria-label="Open applications">
+<h3>Applications <span class="go">Play ›</span></h3>
+<div class="mf"><div><div class="fig"><canvas id="mAP" aria-hidden="true"></canvas></div><div class="cap" id="mAPcap">suspension · stick-slip friction · walking · battery</div></div></div>
+<div class="papers"><a class="chip" href="https://www.sciencedirect.com/science/article/pii/S0967066126001310">Control Eng. Practice 2026</a><a class="chip" href="https://ieeexplore.ieee.org/document/9807330">IEEE L-CSS 2022</a></div></div>
+<div class="side">
+<div class="pn" data-go="highlights" role="link" tabindex="0" aria-label="Open highlights"><div class="hlp">
+<h3>Highlights <span class="go">More ›</span></h3>
+<ul>
+<li><b>PhD 2024</b> · <a href="https://www.minesparis.psl.eu/en/home/">Mines Paris</a> – <a href="https://psl.eu/en">Université PSL</a></li>
+<li class="aw"><b><a href="https://drive.google.com/file/d/1u5-vbHdlFpvVhYRdLY5SlAlNFD2yphjo/view?usp=sharing">Outstanding PhD Research Award</a></b><br>23rd IFAC World Congress</li>
+<li><b><a href="https://ieeexplore.ieee.org/document/11018113">Feature in IEEE Control Systems</a></b></li>
+<li><b>Postdoc</b> · <a href="https://illinois.edu/">UIUC</a> · <a href="https://en.snu.ac.kr/">Seoul National Univ.</a></li>
+<li><b>Visiting</b> · <a href="https://www.keio.ac.jp/en/">Keio Univ.</a> · <a href="https://www.ucsc.edu/">UC Santa Cruz</a></li>
+<li><b>Incoming</b> · <a href="https://www.unimelb.edu.au/">University of Melbourne</a></li>
+<li><b>Collaborators</b> · <a href="https://liberzon.csl.illinois.edu/">D. Liberzon</a>, <a href="https://hyungbo.github.io/">H. Shim</a>, <a href="https://hybrid.soe.ucsc.edu/home">R. G. Sanfelice</a>, <a href="http://www.cyb.ipc.i.u-tokyo.ac.jp/members/hara/">S. Hara</a>, <a href="https://sites.google.com/site/sitepmbernard/home?authuser=1">P. Bernard</a>, …; future: <a href="https://people.eng.unimelb.edu.au/dnesic">D. Nešić</a></li>
+</ul></div></div>
+<div class="pn" data-go="plans" role="link" tabindex="0" aria-label="Open next plans"><div class="npl">
+<h3>Next plans <span class="go">More ›</span></h3>
+<ul class="npb">
+<li><a href="#plan-1">Robust hybrid feedback control</a></li>
+<li><a href="#plan-2">Integration with AI</a></li>
+<li><a href="#plan-3">Open multi-agent systems</a></li>
+</ul>
+</div></div>
+</div>
+</div>
+</section>
 <main>
+<div class="backbar wrap"><a href="#overview" id="backLink">← Back to poster overview</a><a href="#overview" class="next" id="nextLink">Next ›</a></div>
 <section class="hero wrap" id="hybrid">
 <div class="hero-grid">
 <div>
@@ -219,7 +369,7 @@ html{scroll-padding-top:72px}
 <h2>Next plans</h2>
 <p class="lede">From seeing the state to acting on it, safely, with AI in the loop and networks that change.</p>
 <div class="pgrid">
-<div class="pcard"><h3>Robust hybrid feedback control</h3>
+<div class="pcard" id="plan-1"><h3>Robust hybrid feedback control</h3>
 <svg viewBox="0 0 320 170" role="img" aria-label="Plant with uncertainty and disturbance, hybrid observer and hybrid controller in a loop"><defs><marker id="an" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#13294b"/></marker><marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e84a27"/></marker></defs>
 <rect x="104" y="40" width="112" height="36" rx="7" fill="#13294b"/><text x="160" y="63" fill="#fff" font-size="14" font-weight="700" text-anchor="middle">plant</text>
 <rect x="70" y="4" width="34" height="22" rx="5" fill="#fff3ef" stroke="#e84a27" stroke-dasharray="4 2"/><text x="87" y="20" fill="#b23a1a" font-size="14" font-style="italic" text-anchor="middle">Δ</text>
@@ -230,7 +380,7 @@ html{scroll-padding-top:72px}
 <path class="flow" d="M182 141 H142" fill="none" stroke="#e84a27" stroke-width="2" marker-end="url(#ao)"/><text x="162" y="134" font-size="14" font-style="italic" fill="#b23a1a" text-anchor="middle">x̂</text>
 <path class="flow" d="M73 122 V58 H100" fill="none" stroke="#13294b" stroke-width="2" marker-end="url(#an)"/><text x="60" y="92" font-size="14" font-style="italic" fill="#13294b">u</text></svg>
 <p>Observer-based hybrid control that stays stable under model error Δ and disturbances w.</p></div>
-<div class="pcard"><h3>Integration with AI</h3>
+<div class="pcard" id="plan-2"><h3>Integration with AI</h3>
 <svg viewBox="0 0 320 170" role="img" aria-label="AI output feedback loop and physics-informed learning"><line x1="160" y1="6" x2="160" y2="164" stroke="#d5dbe6"/>
 <rect x="30" y="10" width="96" height="30" rx="6" fill="#13294b"/><text x="78" y="30" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">plant</text>
 <rect x="30" y="72" width="96" height="62" rx="6" fill="#fff3ef" stroke="#e84a27" stroke-width="1.6"/>
@@ -243,7 +393,7 @@ html{scroll-padding-top:72px}
 <circle cx="284" cy="70" r="11" fill="#fff" stroke="#13294b" stroke-width="1.6"/><text x="284" y="75" font-size="15" font-weight="700" fill="#13294b" text-anchor="middle">+</text>
 <text x="240" y="148" font-size="12.5" fill="#56627a" text-anchor="middle">physics-informed hybrid,</text><text x="240" y="163" font-size="12.5" fill="#56627a" text-anchor="middle">nonlinear dynamics</text></svg>
 <p>Guarantees when a learned controller sits in the loop, and learning that respects the physics.</p></div>
-<div class="pcard"><h3>Open multi-agent systems</h3>
+<div class="pcard" id="plan-3"><h3>Open multi-agent systems</h3>
 <div class="fig" style="height:170px"><canvas id="cvOM" aria-label="Network where agents join and leave over time"></canvas></div>
 <p>Stability and estimation for networks whose members come and go.</p></div>
 </div>
@@ -261,7 +411,7 @@ html{scroll-padding-top:72px}
 footer{border-top:1px solid var(--line);padding:22px 0;color:var(--mute);font-size:14px}
 @media(max-width:800px){.hlgrid{grid-template-columns:1fr}}
 </style>
-<section class="hl wrap">
+<section class="hl wrap" id="highlights">
 <h2>Highlights</h2>
 <div class="hlgrid">
 <div class="hi gold"><b>Outstanding PhD Research Award</b><span>23rd IFAC World Congress · <a href="https://drive.google.com/file/d/1u5-vbHdlFpvVhYRdLY5SlAlNFD2yphjo/view?usp=sharing">certificate</a> · <a href="https://www.minesparis.psl.eu/blog/actualites/g-q-bao-tran-recoit-loutstanding-phd-research-award-de-lifac/">news</a></span></div>
@@ -293,9 +443,9 @@ const nn = (g, ox, oy, sx, sy) => { const L = [[0,8],[0,32],[1,0],[1,20],[1,40],
 nn('nn', 52, 83, 26, 1); nn('nn2', 186, 62, 26, 1.05);
 
 const sims = [];
-function sim(id, step, draw) {
-  const cv = $(id), ctx = cv.getContext('2d'); const S = { cv, ctx, w: 0, h: 0, on: true, vis: true, step, draw };
-  const fit = () => { const r = cv.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2); cv.width = r.width * d; cv.height = r.height * d; S.w = r.width; S.h = r.height; ctx.setTransform(d, 0, 0, d, 0, 0); };
+function sim(id, step, draw, zoom = 1) {
+  const cv = $(id), ctx = cv.getContext('2d'); const S = { cv, ctx, w: 0, h: 0, on: true, vis: true, step, draw, minis: [] };
+  const fit = () => { const r = cv.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2); cv.width = r.width * d; cv.height = r.height * d; S.w = r.width / zoom; S.h = r.height / zoom; ctx.setTransform(d * zoom, 0, 0, d * zoom, 0, 0); };
   const ro = new ResizeObserver(fit); ro.observe(cv); fit();
   const io = new IntersectionObserver(e => S.vis = e[0].isIntersecting); io.observe(cv);
   sims.push(S); return S;
@@ -693,10 +843,62 @@ kz.addEventListener('pointerup', () => KK.drag = null); kz.style.touchAction = '
 $('mz').oninput = e => { KK.m = +e.target.value; $('mzO').textContent = KK.m; buildKK(); };
 $('kNew').onclick = kkReset;
 
+
+/* ---------- overview: mini live panels + zoom routing ---------- */
+const byId = id => sims.find(s => s.cv.id === id);
+const mini = (id, src, drv, z = .72) => { const o = byId(src), m = sim(id, () => {}, S => o.draw(S), z); m.isMini = true; byId(drv || src).minis.push(m); return m; };
+mini('mHy', 'cvHybrid'); mini('mNL', 'cvNL'); mini('mTS', 'cvTS'); mini('mCart', 'cvCart', null, .55); mini('mMA', 'cvMA', null, .6);
+mini('mKz', 'cvKz', 'cvKx', .55); mini('mES', 'cvES', null, .55); mini('mAP', 'cvAP'); for (let i = 0; i < 600; i++) for (const id of ['cvHybrid', 'cvTS', 'cvES', 'cvNL']) byId(id).step(1 / 60);
+const cloneSvg = (from, to, sfx) => { const sv = document.querySelector(from); if (!sv) return; $(to).innerHTML = sv.outerHTML.replace(/id="(an|ao|nn|nn2)"/g, `id="$1${sfx}"`).replace(/url\(#(an|ao)\)/g, `url(#$1${sfx})`).replace(/role="img"/, 'aria-hidden="true"'); };
+const APN = { susp: 'suspension', stick: 'stick-slip friction', walk: 'walking robot', batt: 'battery' }, APO = ['susp', 'stick', 'walk', 'batt'];
+let apTimer = null;
+const apCycle = on => { clearInterval(apTimer); apTimer = null; if (!on) return; const show = () => { $('mAPcap').textContent = APN[AP.app] + ' · one of four applications'; }; show();
+  apTimer = setInterval(() => { setApp(APO[(APO.indexOf(AP.app) + 1) % 4]); show(); }, 6500); };
+const KEYS = ['hybrid', 'nonlinear', 'timescale', 'agents', 'estimation', 'apps', 'plan-1', 'plan-2', 'plan-3', 'highlights', 'plans'];
+const TOUR = KEYS.filter(k => k !== 'plans');
+const NAMES = { hybrid: 'Hybrid', nonlinear: 'Nonlinear', timescale: 'Multi-time-scale', agents: 'Multi-agent', estimation: 'Estimation', apps: 'Applications', plans: 'Next plans', 'plan-1': 'Robust hybrid control', 'plan-2': 'Integration with AI', 'plan-3': 'Open multi-agent systems', highlights: 'Highlights' };
+const PLANS = ['plan-1', 'plan-2', 'plan-3'];
+const CARDS = ['nonlinear', 'timescale', 'agents', 'estimation', 'apps'];
+const labs = document.querySelector('.labs'), labsHead = [labs.querySelector('h2.t'), labs.querySelector('.lede')];
+let view = null;
+const apply = key => {
+  view = key; document.body.dataset.view = key;
+  if (key === 'overview') { apCycle(true); return; }
+  apCycle(false);
+  const isCard = CARDS.includes(key);
+  $('hybrid').hidden = key !== 'hybrid'; const isPlan = key === 'plans' || PLANS.includes(key); $('plans').hidden = !isPlan;
+  PLANS.forEach(k => { $(k).hidden = isPlan && key !== 'plans' && k !== key; $(k).classList.toggle('solo', k === key); }); $('highlights').hidden = key !== 'highlights';
+  labs.hidden = !isCard; labsHead.forEach(e => e.hidden = true);
+  CARDS.forEach(k => { $(k).hidden = k !== key; $(k).classList.toggle('solo', k === key); });
+  const ti = TOUR.indexOf(key === 'plans' ? 'plan-1' : key), nx = TOUR[(ti + 1) % TOUR.length]; $('nextLink').href = '#' + nx; $('nextLink').textContent = 'Next: ' + NAMES[nx] + ' ›';
+};
+const panelOf = k => document.querySelector(`.pn[data-go="${PLANS.includes(k) ? 'plans' : k}"]`), blockOf = k => $(k);
+const go = (key, animate) => {
+  if (!KEYS.includes(key)) key = 'overview';
+  if (key === view) return;
+  const from = view;
+  const done = () => { if (key === 'overview') { const p = from && panelOf(from); if (p) p.scrollIntoView({ block: 'center' }); else scrollTo(0, 0); } else scrollTo(0, 0); };
+  if (!animate || reduce || !document.startViewTransition) { apply(key); done(); return; }
+  const a = key === 'overview' ? blockOf(from) : panelOf(key), b = key === 'overview' ? panelOf(from) : blockOf(key);
+  if (a) a.style.viewTransitionName = 'zoom';
+  const t = document.startViewTransition(() => { if (a) a.style.viewTransitionName = ''; apply(key); done(); if (b) b.style.viewTransitionName = 'zoom'; });
+  t.finished.finally(() => { if (b) b.style.viewTransitionName = ''; });
+};
+const fromHash = () => decodeURIComponent(location.hash.slice(1)) || 'overview';
+addEventListener('hashchange', () => go(fromHash(), true));
+document.querySelectorAll('.npb li').forEach(li => li.addEventListener('click', e => { if (!e.target.closest('a')) { e.stopPropagation(); location.hash = li.querySelector('a').getAttribute('href').slice(1); } }));
+document.querySelectorAll('.pn[data-go]').forEach(p => {
+  const open = () => { location.hash = p.dataset.go; };
+  p.addEventListener('click', e => { if (e.target.closest('a')) return; open(); });
+  p.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && !e.target.closest('a')) { e.preventDefault(); open(); } });
+});
+go(fromHash(), false);
+addEventListener('load', () => setTimeout(() => scrollTo(0, 0), 0));
+
 let last = performance.now(), wt = 0;
 const loop = now => { const dt = Math.min((now - last) / 1000, .05); last = now; wt += dt;
   $('w1').setAttribute('d', wave(5, wt * .8, 20)); $('w2').setAttribute('d', wave(4, wt * 1.1 + 2, 30));
-  for (const S of sims) if (S.vis) { if (S.on) S.step(dt); if (S.w > 10) S.draw(S); }
+  for (const S of sims) { if (S.on && (S.vis || S.minis.some(m => m.vis))) S.step(dt); if (S.vis && S.w > 10) S.draw(S); }
   if (!reduce) requestAnimationFrame(loop); };
 if (reduce) { $('w1').setAttribute('d', wave(5, 0, 20)); $('w2').setAttribute('d', wave(4, 2, 30)); for (let i = 0; i < 240; i++) for (const S of sims) S.step(1 / 60); for (const S of sims) if (S.w > 10) S.draw(S);
   setInterval(() => { for (const S of sims) if (S.vis && S.w > 10) S.draw(S); }, 500); }
