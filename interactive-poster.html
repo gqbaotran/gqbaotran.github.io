@@ -29,6 +29,21 @@ input[type=range]{accent-color:#e84a27;width:100%;height:44px}
 .fig{position:relative}.fig>canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 html{scroll-padding-top:72px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* fallback for browsers without light-dark() (iPadOS / Safari before 17.5) */
+@supports not (color: light-dark(#000, #fff)) {
+:root{--bg:#ffffff;--ink:#16213a;--mute:#56627a;--panel:#f2f4f8;--card:#ffffff;--line:#d5dbe6;--c-main:#13294b;--c-acc:#e84a27;--c-soft:#e3e8f1;--c-grid:#c9d1de;--c-mute:#5a6478;--c-sky:#e6f0fa;--c-bg:#ffffff}
+.hlp .aw{background:#fff3ef}
+.badge.ok{background:#dff3e6;color:#11633a}
+.badge.bad{background:#fde3dc;color:#b23a1a}
+.hi.gold{background:#fff3ef}
+@media (prefers-color-scheme: dark) {
+:root{--bg:#0a1526;--ink:#e8eef8;--mute:#a3b0c6;--panel:#12233d;--card:#0f1d33;--line:#28405f;--c-main:#a9c4f2;--c-acc:#ff7d5a;--c-soft:#1b3052;--c-grid:#2b4163;--c-mute:#93a1b8;--c-sky:#14304f;--c-bg:#0f1d33}
+.hlp .aw{background:#2a1a16}
+.badge.ok{background:#163a26;color:#8fe0b0}
+.badge.bad{background:#3a1a12;color:#ff9b7d}
+.hi.gold{background:#2a1a16}
+}
+}
 </style>
 </head>
 <body>
@@ -82,7 +97,7 @@ html{scroll-padding-top:72px}
 </style>
 
 <style>
-.ov{padding:clamp(18px,2.4vw,28px) 0 clamp(28px,4vw,48px)}
+.ov{padding-top:clamp(18px,2.4vw,28px);padding-bottom:clamp(28px,4vw,48px)}
 .ovhint{color:var(--mute);font-size:15px;margin:0 0 14px}
 .ovgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(260px,300px);grid-template-areas:"a b c s" "d e f s";gap:16px}
 .pn{background:var(--panel);border-radius:16px;padding:14px 14px 12px;display:flex;flex-direction:column;gap:10px;cursor:pointer;border:1.5px solid transparent;transition:transform .18s,box-shadow .18s,border-color .18s;outline:none}
@@ -131,7 +146,7 @@ body .mast .sub .long{display:none}
 body[data-view=overview] main{display:none}
 body[data-view=overview] #overview{flex:1 1 auto;min-height:0;max-width:none;margin:0;width:100%;box-sizing:border-box;padding:clamp(8px,1.4vh,16px) 1.6vw;display:flex;flex-direction:column}
 body[data-view=overview] .ovhint{display:none}
-body[data-view=overview] .ovgrid{flex:1 1 auto;min-height:0;grid-template-rows:minmax(0,1fr) minmax(0,1fr);gap:clamp(8px,1.2vh,14px);grid-template-columns:repeat(3,minmax(0,1fr)) minmax(250px,21vw)}
+body[data-view=overview] .ovgrid{flex:1 1 auto;min-height:0;grid-template-rows:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"a b c s" "d e f s";gap:clamp(8px,1.2vh,14px);grid-template-columns:repeat(3,minmax(0,1fr)) minmax(250px,21vw)}
 body[data-view=overview] .pn{min-height:0;padding:clamp(8px,1.1vh,12px) 12px;gap:clamp(5px,.8vh,9px)}
 body[data-view=overview] .pn h3{font-size:clamp(16px,2.1vh,21px)}
 body[data-view=overview] .pn .mf{flex:1 1 auto;min-height:0}
@@ -140,8 +155,8 @@ body[data-view=overview] .pn .fig{height:auto;flex:1 1 auto;min-height:0}
 body[data-view=overview] .pn .cap{font-size:clamp(11px,1.4vh,13px);padding-bottom:4px}
 body[data-view=overview] .pn .papers{flex-wrap:nowrap;overflow:hidden}
 body[data-view=overview] .pn .papers .chip{font-size:clamp(11px,1.4vh,13px);min-height:0;padding:clamp(3px,.6vh,6px) 9px}
-body[data-view=overview] .side{min-height:0;gap:clamp(8px,1.2vh,14px)}
-body[data-view=overview] .side>.pn{padding:0;min-height:0;display:flex}
+body[data-view=overview] .side{min-height:0;flex-direction:column;flex-wrap:nowrap;gap:clamp(8px,1.2vh,14px)}
+body[data-view=overview] .side>.pn{padding:0;min-height:0;display:flex;flex-basis:auto}
 body[data-view=overview] .side>.pn:first-child{flex:0 0 auto}body[data-view=overview] .side>.pn:last-child{flex:1 1 auto}
 body[data-view=overview] .side>.pn>div{flex:1;min-height:0}
 body[data-view=overview] .hlp{padding:clamp(8px,1.1vh,12px) 14px}
@@ -427,6 +442,7 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--mute);font-si
 <footer><div class="wrap">G. Q. Bao Tran · <a href="https://www.tran-gia-quoc-bao.com">tran-gia-quoc-bao.com</a> · baotran@illinois.edu · Simulations are illustrative textbook models, not results from the papers.</div></footer>
 
 <script>
+if (window.CanvasRenderingContext2D && !CanvasRenderingContext2D.prototype.roundRect) CanvasRenderingContext2D.prototype.roundRect = function (x, y, w, h, r) { r = Math.min(typeof r === "number" ? r : 0, Math.abs(w) / 2, Math.abs(h) / 2); this.moveTo(x + r, y); this.arcTo(x + w, y, x + w, y + h, r); this.arcTo(x + w, y + h, x, y + h, r); this.arcTo(x, y + h, x, y, r); this.arcTo(x, y, x + w, y, r); this.closePath(); };
 {
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $ = id => document.getElementById(id);
