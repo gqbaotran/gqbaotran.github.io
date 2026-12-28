@@ -1,4 +1,41 @@
+# Search engines and AI search: welcome.
 User-agent: *
 Allow: /
+
+# AI model training: please do not use this site.
+# OpenAI
+User-agent: GPTBot
+Disallow: /
+
+# Anthropic
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+# Google (Gemini training; does not affect Google Search)
+User-agent: Google-Extended
+Disallow: /
+
+# Apple
+User-agent: Applebot-Extended
+Disallow: /
+
+# Meta
+User-agent: meta-externalagent
+Disallow: /
+
+# Common Crawl (used by many AI labs)
+User-agent: CCBot
+Disallow: /
+
+# ByteDance
+User-agent: Bytespider
+Disallow: /
+
+# Cohere
+User-agent: cohere-training-data-crawler
+Disallow: /
 
 Sitemap: https://www.tran-gia-quoc-bao.com/sitemap.xml
