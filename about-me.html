@@ -1779,6 +1779,6 @@ window.__Component__ = Component;</script>
   if (location.hash) { var t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }
 })();
 </script>
-<script>(function(){var u=["ba","otran"].join(""),d=["illi","nois",".","edu"].join(""),a=u+String.fromCharCode(64)+d;function fill(){document.querySelectorAll(".em-x").forEach(function(e){if(e.textContent!==a)e.textContent=a;});}document.addEventListener("click",function(ev){var l=ev.target.closest&&ev.target.closest('a[href="#email"]');if(l){ev.preventDefault();location.href="mai"+"lto:"+a;}},true);fill();new MutationObserver(fill).observe(document.documentElement,{childList:true,subtree:true});})();</script>
+<script>(function(){var u=["ba","otran"].join(""),d=["illi","nois",".","edu"].join(""),a=u+String.fromCharCode(64)+d;function fill(){document.querySelectorAll(".em-x").forEach(function(e){if(e.textContent!==a)e.textContent=a;});}function arm(ev){var l=ev.target.closest&&ev.target.closest('a[href="#email"]');if(l){l.href="mai"+"lto:"+a;l.removeAttribute("target");l.title=a;}}["pointerover","touchstart","focusin","mousedown","click"].forEach(function(t){document.addEventListener(t,arm,{capture:true,passive:true});});fill();new MutationObserver(fill).observe(document.documentElement,{childList:true,subtree:true});})();</script>
 </body>
 </html>
