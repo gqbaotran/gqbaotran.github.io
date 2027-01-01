@@ -1,0 +1,4 @@
+# ai.txt — this site does not permit use of its text, images or code for AI training or AI products.
+User-Agent: *
+Disallow: /
+Disallow: *

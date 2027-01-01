@@ -2,6 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; media-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noai, noimageai">
+<meta name="tdm-reservation" content="1">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Seeing inside systems that jump, switch, and cooperate · G. Q. Bao Tran</title>
 <meta name="description" content="Interactive poster by G. Q. Bao Tran for the Meet the Faculty Candidates Poster Session at IEEE CDC 2026: live simulations of hybrid, nonlinear, multi-time-scale and multi-agent systems, observers and applications.">
@@ -12,8 +16,7 @@
 <meta property="og:title" content="Seeing inside systems that jump, switch, and cooperate">
 <meta property="og:description" content="Interactive poster, IEEE CDC 2026 Meet the Faculty Candidates Poster Session. Every picture is a live simulation.">
 <meta property="og:url" content="https://www.tran-gia-quoc-bao.com/interactive-poster">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>@font-face{font-family:"Fira Sans";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/firasans-regular.woff) format("woff")}@font-face{font-family:"Fira Sans";font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/firasans-medium.woff) format("woff")}@font-face{font-family:"Fira Sans";font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/firasans-bold.woff) format("woff")}@font-face{font-family:"Fira Sans";font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/firasans-extrabold.woff) format("woff")}@font-face{font-family:"Fira Sans";font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/firasans-italic.woff) format("woff")}</style>
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1526);--ink:light-dark(#16213a,#e8eef8);--mute:light-dark(#56627a,#a3b0c6);--panel:light-dark(#f2f4f8,#12233d);--card:light-dark(#ffffff,#0f1d33);--line:light-dark(#d5dbe6,#28405f);--navy:#13294b;--c-main:light-dark(#13294b,#a9c4f2);--c-acc:light-dark(#e84a27,#ff7d5a);--c-soft:light-dark(#e3e8f1,#1b3052);--c-grid:light-dark(#c9d1de,#2b4163);--c-mute:light-dark(#5a6478,#93a1b8);--c-sky:light-dark(#e6f0fa,#14304f);--c-bg:light-dark(#ffffff,#0f1d33)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -72,7 +75,7 @@ html{scroll-padding-top:72px}
 <p class="sub">Hybrid · nonlinear · multi-agent: stability, estimation, and control with guarantees.<span class="long"> Every picture below is a live simulation you can poke.</span> <span class="ovonly">Click any panel to zoom in and play.</span></p>
 <nav class="nav" aria-label="Sections"><a href="#overview">Overview</a><a href="#hybrid">Hybrid</a><a href="#nonlinear">Nonlinear</a><a href="#timescale">Multi-time-scale</a><a href="#agents">Multi-agent</a><a href="#estimation">Estimation</a><a href="#apps">Applications</a><a href="#plans">Next plans</a><a href="#highlights">Highlights</a></nav>
 </div>
-<div class="who"><b>G. Q. Bao Tran</b>University of Illinois Urbana-Champaign<br><a href="https://www.tran-gia-quoc-bao.com">tran-gia-quoc-bao.com</a> · <a href="https://www.tran-gia-quoc-bao.com/publications">publications</a><br>baotran@illinois.edu</div>
+<div class="who"><b>G. Q. Bao Tran</b>University of Illinois Urbana-Champaign<br><a href="https://www.tran-gia-quoc-bao.com">tran-gia-quoc-bao.com</a> · <a href="https://www.tran-gia-quoc-bao.com/publications">publications</a><br><a href="#email"><span class=em-x>e-mail</span></a></div>
 </div>
 </header>
 
@@ -439,7 +442,7 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--mute);font-si
 <p class="lede" style="margin-top:16px">Collaborators: <a href="https://liberzon.csl.illinois.edu/">D. Liberzon</a>, <a href="https://hyungbo.github.io/">H. Shim</a>, <a href="https://hybrid.soe.ucsc.edu/home">R. G. Sanfelice</a>, <a href="http://www.cyb.ipc.i.u-tokyo.ac.jp/members/hara/">S. Hara</a>, <a href="https://sites.google.com/site/sitepmbernard/home?authuser=1">P. Bernard</a>, …; future: <a href="https://people.eng.unimelb.edu.au/dnesic">D. Nešić</a>. All papers: <a href="https://www.tran-gia-quoc-bao.com/publications">tran-gia-quoc-bao.com/publications</a>.</p>
 </section>
 </main>
-<footer><div class="wrap">G. Q. Bao Tran · <a href="https://www.tran-gia-quoc-bao.com">tran-gia-quoc-bao.com</a> · baotran@illinois.edu · Simulations are illustrative textbook models, not results from the papers.</div></footer>
+<footer><div class="wrap">G. Q. Bao Tran · <a href="https://www.tran-gia-quoc-bao.com">tran-gia-quoc-bao.com</a> · <a href="#email"><span class=em-x>e-mail</span></a> · Simulations are illustrative textbook models, not results from the papers.</div></footer>
 
 <script>
 if (window.CanvasRenderingContext2D && !CanvasRenderingContext2D.prototype.roundRect) CanvasRenderingContext2D.prototype.roundRect = function (x, y, w, h, r) { r = Math.min(typeof r === "number" ? r : 0, Math.abs(w) / 2, Math.abs(h) / 2); this.moveTo(x + r, y); this.arcTo(x + w, y, x + w, y + h, r); this.arcTo(x + w, y + h, x, y + h, r); this.arcTo(x, y + h, x, y, r); this.arcTo(x, y, x + w, y, r); this.closePath(); };
@@ -922,5 +925,6 @@ else requestAnimationFrame(loop);
 }
 </script>
 <script>document.querySelectorAll('a[href^="http"]').forEach(a=>{a.target="_blank";a.rel="noopener"});</script>
+<script>(function(){var u=["ba","otran"].join(""),d=["illi","nois",".","edu"].join(""),a=u+String.fromCharCode(64)+d;document.querySelectorAll(".em-x").forEach(function(e){e.textContent=a;});document.addEventListener("click",function(ev){var l=ev.target.closest&&ev.target.closest('a[href="#email"]');if(l){ev.preventDefault();location.href="mai"+"lto:"+a;}},true);})();</script>
 </body>
 </html>
